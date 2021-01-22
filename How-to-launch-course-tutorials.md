@@ -30,17 +30,11 @@ After you first launch to the JupyterLab server, please start a terminal window 
 
 **FIXME: add screenshot**
 
-The left panel of the JupyterLab displays all files available. You should see some files added.
+The left panel of the JupyterLab displays all files available. You should see some files added. If you don't see them, you can try to click on the "refresh" button on the top right of the left panel.
 
 **FIXME: add screenshot**
 
 If you see IPython notebooks (`.ipynb` files) displayed, you can click on them to launch and run the tutorial directly from these notebooks. Otherwise, please click on the PDF documents (`.pdf` files) to show them in the browser, and follow the instructions to run them in the terminal console that you can launch from JupyterLab.
-
-**Note: the JupyterLab server you launched may be killed at the end of the day to free the computing resource for exercises of next day.**
-**It therefore strongly encouraged that you save your work after you complete the tutorial.**
-There are two ways to do this: 
-- Save to your computer: to do this, simply right click on the notebook to bring up the dropdown menu, and click `Download` to download the notebook to your computer to save your own copy.
-- Save on the cloud server: copy the notebook (or other files) you want to save to `work` folder found in the left panel showing the directory tree. You can feel free to organize contents in `work` folder, eg, create sub-folders for each exercise. Contents saved to this folder will be available throughout the entire course, and can be accessed when you launch a new JupyterLab server for a tutorial.
 
 ## Convert & Save tutorials to MS Word format
 
@@ -61,15 +55,12 @@ You will be in a command environment to run the tutorials.
 
 **FIXME: screenshot**
 
-When you are done with the tutorial just type `exit` to exit. If you log in again, your session should resume unless the container has been terminated externally. If you want to fresh restart the container you can add `--restart` switch to the command above.
+To download the tutorial material, type in the terminal
 
-**Note: the container may be killed periodically to maintain the server at a reasonable load.** To save your work:
-
-- Transfer output generated during the tutorial to the cloud server: move or copy results to `~/work` folder. This will save them to the cloud server under your home directory. 
-
-Example after you log in to the container: 
-
-```bash
-cd # this will change your directory to $HOME
-cp *.* ~/work # this will copy all files from $HOME to $HOME/work. You can also replace `cp` with `mv` if you want to move the files instead of copy them over
 ```
+cd work
+pull-tutorial
+```
+You can start working on the tutorials now.
+
+When you are done with the tutorial just type `exit` to exit. If you log in again, your session should resume unless the container has been terminated externally. If you want to fresh restart the container you can add `--restart` switch to the command above.
