@@ -64,3 +64,17 @@ pull-tutorial
 You can start working on the tutorials now.
 
 When you are done with the tutorial just type `exit` to exit. If you log in again, your session should resume unless the container has been terminated externally. If you want to fresh restart the container you can add `--restart` switch to the command above.
+
+
+**Note: the container may be killed periodically to maintain the server at a reasonable load. Any changes you make outside this folder will be lost.**
+
+# For shared Linux account
+
+If you share a Linux account with other students, you need to add `--my-name` to the launch commands:
+
+```
+statgen-setup launch --tutorial <tutorial> --my-name <my-name>
+statgen-setup login --tutorial <tutorial> --my-name <my-name>
+```
+
+where `<tutorial>` is one of the available tutorials. `<my-name>` is any (unique) identification of your choice that should not conflict with the choice of another user if you share a computer. If you have your unique Linux user accounts, you can leave it unspecified. 
