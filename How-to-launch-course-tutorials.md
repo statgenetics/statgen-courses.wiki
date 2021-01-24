@@ -61,7 +61,7 @@ You will be in a command environment. Please navigate to `work` directory by typ
 cd work
 ```
 
-![terminal_shell](/Users/shuaihaoyue/Desktop/shell.png)
+![terminal_shell](https://github.com/statgenetics/statgen-courses/wiki/images/shell.png)
 
 You should see data files under this directory. You can start working on the tutorials now.
 
