@@ -18,24 +18,34 @@ To launch, for example `finemap` exercise in JupyterLab, run from the command te
 statgen-setup launch --tutorial finemap
 ```
 
-**FIXME: add screenshot**
+![launch](/Users/shuaihaoyue/Desktop/launch_1.png)
 
 
-You should see a line printed on the screen that contains a URL. In this example it is `FIXME`. Please copy that URL to your web browser. Your JupyterLab server should start:
+When it's done, you should see a line printed on the screen that contains a URL:
+![url](/Users/shuaihaoyue/Desktop/launch_url.png)
 
-**FIXME: add screenshot**
+In this example it is ` http://207.246.125.18/student_12/finemap`. Please copy that URL to your web browser. Your JupyterLab server should start like this:
+
+![jupyter](/Users/shuaihaoyue/Desktop/jupyter.png)
 
 We will instruct you the tutorial to launch as we progress to the relevant tutorial during the course.
 
 The left panel of the JupyterLab displays all files available. If you see IPython notebooks (`.ipynb` files) displayed, you can click on them to launch and run the tutorial directly from these notebooks. Otherwise, please click on the PDF documents (`.pdf` files) to show them in the browser, and follow the instructions to run them in the terminal console that you can launch from JupyterLab.
 
-**FIXME: add screenshot showing how to launch terminal console from JupyterLab**
+**How to launch terminal console from JupyterLab:**
+
+Click on `File`--> `New` --> `Terminal`
+
+![steps](/Users/shuaihaoyue/Desktop/steps.png)
+
+Then your Terminal console should be launched:
+
+![terminal](/Users/shuaihaoyue/Desktop/terminal_console.png)
 
 ## Convert & Save tutorials to MS Word format
 
 We have the server configured to make it possible to export a notebook as `docx` file (MS Word format) 
-to your local computer. To do this, simply click on `File` button in the menu bar at the top left of the
-notebook interface, then `Export Notebook As -> Export Notebook to Docx`. Notice that PDF format export is
+to your local computer. To do this, simply click on `File` button as shown above, then `Export Notebook As -> Export Notebook to Docx`. Notice that PDF format export is
 currently not supported (requires `xelatex` which we don't install in our server).
 
 # Option 2: Launch from command shell
@@ -51,7 +61,7 @@ You will be in a command environment. Please navigate to `work` directory by typ
 cd work
 ```
 
-**FIXME: screenshot**
+![terminal_shell](/Users/shuaihaoyue/Desktop/shell.png)
 
 You should see data files under this directory. You can start working on the tutorials now.
 
