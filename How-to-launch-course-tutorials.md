@@ -20,6 +20,7 @@ statgen-setup launch --tutorial finemap
 
 **FIXME: add screenshot**
 
+
 You should see a line printed on the screen that contains a URL. In this example it is `FIXME`. Please copy that URL to your web browser. Your JupyterLab server should start:
 
 **FIXME: add screenshot**
