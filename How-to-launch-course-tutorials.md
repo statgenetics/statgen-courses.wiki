@@ -18,15 +18,15 @@ To launch, for example `finemap` exercise in JupyterLab, run from the command te
 statgen-setup launch --tutorial finemap
 ```
 
-![launch](/Users/shuaihaoyue/Desktop/launch_1.png)
+![launch](https://github.com/statgenetics/statgen-courses/wiki/images/launch_1.png)
 
 
 When it's done, you should see a line printed on the screen that contains a URL:
-![url](/Users/shuaihaoyue/Desktop/launch_url.png)
+![url](https://github.com/statgenetics/statgen-courses/wiki/images/launch_url.png)
 
 In this example it is ` http://207.246.125.18/student_12/finemap`. Please copy that URL to your web browser. Your JupyterLab server should start like this:
 
-![jupyter](/Users/shuaihaoyue/Desktop/jupyter.png)
+![jupyter](https://github.com/statgenetics/statgen-courses/wiki/images/jupyter.png)
 
 We will instruct you the tutorial to launch as we progress to the relevant tutorial during the course.
 
@@ -36,11 +36,11 @@ The left panel of the JupyterLab displays all files available. If you see IPytho
 
 Click on `File`--> `New` --> `Terminal`
 
-![steps](/Users/shuaihaoyue/Desktop/steps.png)
+![steps](https://github.com/statgenetics/statgen-courses/wiki/images/steps.png)
 
 Then your Terminal console should be launched:
 
-![terminal](/Users/shuaihaoyue/Desktop/terminal_console.png)
+![terminal](https://github.com/statgenetics/statgen-courses/wiki/images/terminal_console.png)
 
 ## Convert & Save tutorials to MS Word format
 
