@@ -14,7 +14,7 @@ You will then land in a shell environment ready to launch the exercises.
 
 This is the only option for exercises written in IPython Notebooks. JupyterLab also offers shell terminals that you can use to run command based exercise.
 
-the Available exercise names annovar, epistasis, fastlmm-gcta, finemap, nps, pleiotropy, plink, pseq, vat.
+the Available exercise names `annovar`, `epistasis`, `fastlmm-gcta`, `finemap`, `nps`, `pleiotropy`, `plink`, `pseq`, and `vat`.
 
 To launch, for example `finemap` exercise in JupyterLab, run from the command terminal:
 
