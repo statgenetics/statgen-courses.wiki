@@ -6,13 +6,15 @@ You will be provided with the username and address to connect to a cloud server 
 
 On MacOS and Linux, this is done using the terminal program and running ssh student##@rock##.statgen.us, where the ## are the numbers provided to you for your account.  After running this command, you'll be prompted for your password.
 
-On windows, using putty, connect to the host rock##.statgen.us, again where ## have been provided; when you connect, you will then be prompted for your username and then your password.
+On Windows, using putty, connect to the host rock##.statgen.us, again where ## have been provided; when you connect, you will then be prompted for your username and then your password.
 
 You will then land in a shell environment ready to launch the exercises.
 
 # Option 1: Launch in JupyterLab
 
 This is the only option for exercises written in IPython Notebooks. JupyterLab also offers shell terminals that you can use to run command based exercise.
+
+the Available exercise names annovar, epistasis, fastlmm-gcta, finemap, nps, pleiotropy, plink, pseq, vat.
 
 To launch, for example `finemap` exercise in JupyterLab, run from the command terminal:
 
