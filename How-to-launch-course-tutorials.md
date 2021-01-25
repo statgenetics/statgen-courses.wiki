@@ -2,9 +2,11 @@ Our course tutorials are available as docker images with pre-installed software 
 
 # Login to the cloud server
 
-You will be provided with the username and address to connect to a cloud server for running the exercises. To get on the server, you need to open up a shell command terminal on your computer and 
+You will be provided with the username and address to connect to a cloud server for running the exercises. To get on the server, you need to open up a shell command terminal on your computer and use ssh to connect to the server.
 
-**Carl: FIXME ....**
+On MacOS and Linux, this is done using the terminal program and running ssh student##@rock##.statgen.us, where the ## are the numbers provided to you for your account.  After running this command, you'll be prompted for your password.
+
+On windows, using putty, connect to the host rock##.statgen.us, again where ## have been provided; when you connect, you will then be prompted for your username and then your password.
 
 You will then land in a shell environment ready to launch the exercises.
 
