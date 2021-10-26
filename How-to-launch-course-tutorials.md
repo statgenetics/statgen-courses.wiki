@@ -17,17 +17,23 @@ You will then land in a shell environment ready to launch the exercises.
 
 You can run the exercise either through JuptyerLab or through a command interface. Both options are discussed below. **We recommend Option 1 but you can use Option 2 as plan B if the JupyterLab interface does not work as expected** (typically happens when you have tight resource on your machine)
 
+# Alternative to cloud server: use your own computer
+
+If you use your own computer, e.g. a Mac desktop, you need to install [`docker`](https://docs.docker.com/get-docker/) and [`SoS`](https://vatlab.github.io/sos-docs/running.html#Local-installation) software. You will also need to obtain a copy of the `statgen-setup` script -- please download it from [here](https://raw.githubusercontent.com/statgenetics/statgen-courses/master/src/statgen-setup) and save it to your computer. 
+
 # Option 1: Launch in JupyterLab
 
 This is the only option for exercises written in IPython Notebooks. JupyterLab also offers shell terminals that you can use to run command based exercise.
 
-The available exercise names `annovar`, `epistasis`, `fastlmm-gcta`, `finemap`, `nps`, `pleiotropy`, `plink`, `pseq`, and `vat`.
+The available exercise names are `annovar`, `epistasis`, `fastlmm-gcta`, `finemap`, `nps`, `pleiotropy`, `plink`, `pseq`, `ldpred2`, and `vat`.
 
 To launch, for example `finemap` exercise in JupyterLab, run from the command terminal:
 
 ```
 statgen-setup launch --tutorial finemap
 ```
+
+Or, `sos run ./statgen-setup launch --tutorial finemap` if `statgen-setup` script is not installed to the system's PATH but is available under current directory, i.e., `./`.
 
 ![launch](https://github.com/statgenetics/statgen-courses/wiki/images/launch_1.png)
 
