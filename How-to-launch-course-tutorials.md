@@ -47,7 +47,7 @@ In this example it is ` http://207.246.125.18/student_12/finemap`. Please copy t
 
 We will instruct you the tutorial to launch as we progress to the relevant tutorial during the course.
 
-The left panel of the JupyterLab displays all files available. If you see IPython notebooks (`.ipynb` files) displayed, you can click on them to launch and run the tutorial directly from these notebooks. Otherwise, please click on the PDF documents (`.pdf` files) to show them in the browser, and follow the instructions to run them in the terminal console that you can launch from JupyterLab.
+The left panel of the JupyterLab displays all files available. If you see IPython notebooks (`.ipynb` files) displayed, you can click on them to launch and run the tutorial directly from these notebooks. Otherwise, please click on the PDF documents (`.pdf` files) to show them in the browser, and follow the instructions to run them in the terminal console that you can launch from JupyterLab. **If the left panel is empty, please open a terminal console from JupyterLab and run `get-data` to download and deploy the tutorial material**.
 
 **How to launch terminal console from JupyterLab:**
 
