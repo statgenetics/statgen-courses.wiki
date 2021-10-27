@@ -19,9 +19,14 @@ You can run the exercise either through JuptyerLab or through a command interfac
 
 # Alternative to cloud server: use your own computer
 
-If you use your own computer, e.g. a Mac desktop, you need to install [`docker`](https://docs.docker.com/get-docker/) and [`SoS`](https://vatlab.github.io/sos-docs/running.html#Local-installation) software. You will also need to obtain a copy of the `statgen-setup` script -- please download it from [here](https://raw.githubusercontent.com/statgenetics/statgen-courses/master/src/statgen-setup) and save it to your computer. 
+If you use your own computer, e.g. a Mac or Linux desktop, you need to install [`docker`](https://docs.docker.com/get-docker/) and [`SoS`](https://vatlab.github.io/sos-docs/running.html#Local-installation) software. You will also need to obtain a copy of the `statgen-setup` script -- please download it from [here](https://raw.githubusercontent.com/statgenetics/statgen-courses/master/src/statgen-setup) and save it to your computer. 
 
-# Option 1: Launch in JupyterLab
+A few notes for Mac users:
+
+1. After Docker is installed, you will need to have an account on https://hub.docker.com and use that to login to your Docker service. To test if your Docker engine is installed properly and is active, please open up a terminal and type `docker run hello-world`. You should see greeting messages output on the screen, indicating successful installation.
+2. Mac does not come with Python 3 by default, which is needed to install SoS. We suggest installing Python 3 through [the Bash version of `miniconda3`](https://docs.conda.io/en/latest/miniconda.html). After you download the installation package, please open up your command terminal, navigate to the folder the installer is located (via `cd` command), and run `bash Miniconda3-latest-MacOSX-x86_64.sh`. Follow the prompts to install. After installation is complete, you need to open up a new terminal window for the new miniconda environment to take effect.
+
+# Option 1: Launch exercise in JupyterLab
 
 This is the only option for exercises written in IPython Notebooks. JupyterLab also offers shell terminals that you can use to run command based exercise.
 
