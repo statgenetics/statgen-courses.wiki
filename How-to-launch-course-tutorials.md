@@ -21,7 +21,7 @@ You can run the exercise either through JuptyerLab or through a command interfac
 
 We use [`docker`](https://docker.com) to configure the tutorial software environment, and a script called `statgen-setup`, written in [`SoS` language](https://vatlab.github.io/sos-docs/) to initialize the docker containers for running the tutorials. If you use your own computer, e.g. a Mac or Linux laptop, you need to install `docker` and `SoS`, as well as the `statgen-setup` script. 
 
-**Instructions below are tested on Mac and Linux computers. Currently we do not offer support to running under Windows, although everything should still work with Windows computers where there is a pre-configured command terminal environment. Savvy Windows users should still be able to set it up on their Windows machines by following and adapting these instructions. **
+**Instructions below are tested on Mac and Linux computers. Currently we do not offer support to running under Windows, although everything should still work with Windows computers where there is a pre-configured command terminal environment. Savvy Windows users should still be able to set it up on their Windows machines by following and adapting these instructions.**
 
 ## Install Docker
 
