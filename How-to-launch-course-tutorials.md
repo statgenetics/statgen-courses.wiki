@@ -47,19 +47,16 @@ The `pip` module for Python 3 should be available if you have installed `minicon
 
 Please download this [`statgen-set` script](https://raw.githubusercontent.com/statgenetics/statgen-courses/master/src/statgen-setup), save it to your computer with filename `statgen-setup`. Let's suppose it is saved under `Downloads` folder of your HOME directory. Then please open your command terminal, and run `chmod +x ~/Downloads/statgen-setup` to make this script executable. You should now be able to run this script in the command terminal as `~/Downloads/statgen-setup`. Please test it by typing `~/Downloads/statgen-setup -h` to output the help information for this script.
 
-You can also move this script to specific folders in your system (`bash` PATH) such that you will be able to run it simply as `statgen-setup` without having to type in the path `~/Downloads`. One possibility is to install it to where `sos` program is installed. To do so, first type:
-
-```
-which sos
-```
-
-to see the path where `sos` is installed to. Then you can move `statgen-setup` script to that same path (either via `mv` command on the terminal, or cut and paste it through the file manager in your operating system).
+You can also move this script to specific folders in your system (`bash` PATH) such that you will be able to run it simply as `statgen-setup` without having to type in the path `~/Downloads`. One possibility is to install it to where `sos` program is installed. To do so, first type `which sos` to see the path where `sos` is installed to. Then you can move `statgen-setup` script to that same path (either via `mv` command on the terminal, or cut and paste it through the file manager in your operating system).
 
 # Option 1: Launch exercise in JupyterLab
 
-This is the only option for exercises written in IPython Notebooks. JupyterLab also offers shell terminals that you can use to run command based exercise.
+This is the only option for exercises written in IPython Notebooks (although JupyterLab also offers shell terminals that you can use to run command based tutorials). Currently available tutorials based on Ipython Notebooks are:
 
-The available exercise names are `annovar`, `epistasis`, `fastlmm-gcta`, `finemap`, `nps`, `pleiotropy`, `plink`, `pseq`, `ldpred2`, and `vat`.
+- `finemap`
+- `ldpred2`
+- `vat`
+- `regenie`
 
 To launch, for example `finemap` exercise in JupyterLab, run from the command terminal:
 
@@ -67,10 +64,9 @@ To launch, for example `finemap` exercise in JupyterLab, run from the command te
 statgen-setup launch --tutorial finemap
 ```
 
-Or, `sos run ./statgen-setup launch --tutorial finemap` if `statgen-setup` script is not installed to the system's PATH but is available under current directory, i.e., `./`.
+Or, e.g., `~/Downloads/statgen-setup launch --tutorial finemap` if `statgen-setup` script is located in `~/Dowlnoads` and not is installed to the system's PATH (and thus cannot be accessed via simply running `statgen-setup`).
 
 ![launch](https://github.com/statgenetics/statgen-courses/wiki/images/launch_1.png)
-
 
 When it's done, you should see a line printed on the screen that contains a URL:
 ![url](https://github.com/statgenetics/statgen-courses/wiki/images/launch_url.png)
@@ -79,9 +75,12 @@ In this example it is ` http://207.246.125.18/student_12/finemap`. Please copy t
 
 ![jupyter](https://github.com/statgenetics/statgen-courses/wiki/images/jupyter.png)
 
-We will instruct you the tutorial to launch as we progress to the relevant tutorial during the course.
+The left panel of the JupyterLab displays all files available. If you see IPython notebooks (`.ipynb` files) displayed, you can click on them to launch and run the tutorial directly from these notebooks. Otherwise, please click on the PDF documents (`.pdf` files) to show them in the browser, and follow the instructions to run them in the terminal console that you can launch from JupyterLab. **If the left panel is empty, please open a terminal console from JupyterLab and run `get-data` to download and deploy the tutorial material**. Currently, the following exercise requires the additional `get-data` run:
 
-The left panel of the JupyterLab displays all files available. If you see IPython notebooks (`.ipynb` files) displayed, you can click on them to launch and run the tutorial directly from these notebooks. Otherwise, please click on the PDF documents (`.pdf` files) to show them in the browser, and follow the instructions to run them in the terminal console that you can launch from JupyterLab. **If the left panel is empty, please open a terminal console from JupyterLab and run `get-data` to download and deploy the tutorial material**.
+- `ldpred2`
+- `regenie`
+
+It may take a while for `get-data` command to load the data. Please wait to start the tutorials until after the command is complete.
 
 **How to launch terminal console from JupyterLab:**
 
