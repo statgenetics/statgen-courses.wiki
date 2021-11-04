@@ -15,7 +15,7 @@ On Windows, using `putty`, connect to the host `rock##.statgen.us`, again where 
 
 You will then land in a shell environment ready to launch the exercises.
 
-You can run the exercise either through JuptyerLab or through a command interface. Both options are discussed below. **We recommend Option 1 but you can use Option 2 as plan B if the JupyterLab interface does not work as expected** (typically happens when you have tight resource on your machine)
+You can run the exercise either through JuptyerLab or through a command interface. Both options are discussed below. **We recommend Option 1 when possible, but you can use Option 2 as plan B if the JupyterLab interface does not work as expected** (typically due to low available memory in the cloud server).
 
 # Alternative to cloud server: use your own computer
 
