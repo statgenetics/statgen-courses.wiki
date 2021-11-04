@@ -19,12 +19,41 @@ You can run the exercise either through JuptyerLab or through a command interfac
 
 # Alternative to cloud server: use your own computer
 
-If you use your own computer, e.g. a Mac or Linux desktop, you need to install [`docker`](https://docs.docker.com/get-docker/) and [`SoS`](https://vatlab.github.io/sos-docs/running.html#Local-installation) software. You will also need to obtain a copy of the `statgen-setup` script -- please download it from [here](https://raw.githubusercontent.com/statgenetics/statgen-courses/master/src/statgen-setup) and save it to your computer. 
+We use [`docker`](https://docker.com) to configure the tutorial software environment, and a script called `statgen-setup`, written in [`SoS` language](https://vatlab.github.io/sos-docs/) to initialize the docker containers for running the tutorials. If you use your own computer, e.g. a Mac or Linux laptop, you need to install `docker` and `SoS`, as well as the `statgen-setup` script. 
+
+## Install Docker
+
+Please download the [docker installer](https://docs.docker.com/get-docker/) for your operating system, and follow the instructions from the download page to install Docker. 
 
 A few notes for Mac users:
 
-1. After Docker is installed, you will need to have an account on https://hub.docker.com and use that to login to your Docker service. To test if your Docker engine is installed properly and is active, please open up a terminal and type `docker run hello-world`. You should see greeting messages output on the screen, indicating successful installation.
-2. Mac does not come with Python 3 by default, which is needed to install SoS. We suggest installing Python 3 through [the Bash version of `miniconda3`](https://docs.conda.io/en/latest/miniconda.html). After you download the installation package, please open up your command terminal, navigate to the folder the installer is located (via `cd` command), and run `bash Miniconda3-latest-MacOSX-x86_64.sh`. Follow the prompts to install. After installation is complete, you need to open up a new terminal window for the new miniconda environment to take effect.
+1. After Docker is installed, please click on the Docker icon (found in your `Applications`) to open up the Docker Engine. You will need to use your user account at https://hub.docker.com to login to your Docker client in order to access imaged released on dockerhub. If you do not have an account please register one and use it. 
+2. Every time you restart your machine you may need to restart Docker Engine manually if you would like to run the tutorials. You should see a whale-like icon on your task bar indicating that docker service is running on the background of your computer.
+3. To test if your Docker engine is installed properly and is active, please open up a command terminal (found in your `Applications`) and type `docker run hello-world`. You should see greeting messages output on the screen, indicating successful installation.
+
+## Install SoS
+
+SoS requires Python 3. If your computer already has Python 3 and has the `pip` module installed with Python 3, you may skip the next section on `miniconda3`.
+
+### Install Python 3 environment via `miniconda3`
+
+We suggest installing Python 3 through [the Bash version of `miniconda3`](https://docs.conda.io/en/latest/miniconda.html). After you download the installation package, please open up your command terminal, navigate to the folder the installer is located (via `cd` command), and run `bash Miniconda3-latest-MacOSX-x86_64.sh`. Follow the prompts to install. After installation is complete, you need to open up a new terminal window for the new `conda` environment to take effect. You can type in the command terminal `which conda` to verify the installation. You should see an output of the path at which `miniconda3` is installed.
+
+### Install SoS via `pip`
+
+The `pip` module for Python 3 should be available if you have installed `miniconda3` or other equivalent packages. To install SoS, please type in command terminal `pip install sos` to download the software from the Internet and install it. To verify the installation please type `sos -h` you should see valid output showing the command interface of the `sos` program.
+
+## Install `statgen-setup` script
+
+Please download this [`statgen-set` script](https://raw.githubusercontent.com/statgenetics/statgen-courses/master/src/statgen-setup), save it to your computer with filename `statgen-setup`. Let's suppose it is saved under `Downloads` folder of your HOME directory. Then please open your command terminal, and run `chmod +x ~/Downloads/statgen-setup` to make this script executable. You should now be able to run this script in the command terminal as `~/Downloads/statgen-setup`. Please test it by typing `~/Downloads/statgen-setup -h` to output the help information for this script.
+
+You can also move this script to specific folders in your system (`bash` PATH) such that you will be able to run it simply as `statgen-setup` without having to type in the path `~/Downloads`. One possibility is to install it to where `sos` program is installed. To do so, first type:
+
+```
+which sos
+```
+
+to see the path where `sos` is installed to. Then you can move `statgen-setup` script to that same path (either via `mv` command on the terminal, or cut and paste it through the file manager in your operating system).
 
 # Option 1: Launch exercise in JupyterLab
 
