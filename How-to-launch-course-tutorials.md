@@ -100,9 +100,24 @@ We have the server configured to make it possible to export a notebook as `docx`
 to your local computer. To do this, simply click on `File` button as shown above, then `Export Notebook As -> Export Notebook to Docx`. Notice that PDF format export is
 currently not supported (requires `xelatex` which we don't install in our server).
 
-# Option 2: Launch from command shell
+# Option 2: run exercise from command shell
 
-To launch, for example `finemap` exercise in JupyterLab, run from the command terminal:
+Currently, the following tutorials are only available from command terminal:
+
+- `annovar`
+- `epistasis`
+- `fastlmm-gcta`
+- `gemini`
+- `plink`
+- `mlink`
+- `pleiotropy`
+- `nps`
+- `popgen`
+- `pseq`
+- `regression`
+- `slink`
+
+To run, for example `finemap` exercise from command terminal, please run:
 
 ```
 statgen-setup login --tutorial finemap
