@@ -29,9 +29,9 @@ Please download the [docker installer](https://docs.docker.com/get-docker/) for 
 
 A few notes for Mac users:
 
-1. After Docker is installed, please click on the Docker icon (found in your `Applications`) to open up the Docker Engine. You will need to use your user account at https://hub.docker.com to login to your Docker client in order to access imaged released on dockerhub. If you do not have an account please register one and use it. 
+1. After Docker is installed, please click on the Docker icon (found in your `Applications`) to turn on the Docker Engine. You will need to use your user account at https://hub.docker.com to login to your Docker client in order to access imaged released on dockerhub. If you do not have an account please register one and use it. 
 2. Every time you restart your machine you may need to restart Docker Engine manually if you would like to run the tutorials. You should see a whale-like icon on your task bar indicating that docker service is running on the background of your computer.
-3. To test if your Docker engine is installed properly and is active, please open up a command terminal (found in your `Applications`) and type `docker run hello-world`. You should see greeting messages output on the screen, indicating successful installation.
+3. To test if Docker is installed properly and is ready to use, please open up a command terminal (found in your `Applications`) and type `docker run hello-world`. You should see greeting messages output on the screen, indicating successful installation.
 
 ## Install SoS
 
