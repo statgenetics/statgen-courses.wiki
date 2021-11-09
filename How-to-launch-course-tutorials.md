@@ -56,9 +56,15 @@ The `pip` module for Python 3 should be available if you have installed `minicon
 
 ## Install `statgen-setup` script
 
-Please download this [`statgen-set` script](https://raw.githubusercontent.com/statgenetics/statgen-courses/master/src/statgen-setup), save it to your computer with filename `statgen-setup`. Let's suppose it is saved under `Downloads` folder of your HOME directory. Then please open your command terminal, and run `chmod +x ~/Downloads/statgen-setup` to make this script executable. You should now be able to run this script in the command terminal as `~/Downloads/statgen-setup`. Please test it by typing `~/Downloads/statgen-setup -h` to output the help information for this script.
+Please download this [`statgen-set` script](https://raw.githubusercontent.com/statgenetics/statgen-courses/master/src/statgen-setup), save it to your computer with filename `statgen-setup`. Then please open your command terminal, use `cd` command to navigate to where the file is downloaded and saved to (on Mac OS it should be `~/Downloads` by default), and run
 
-You can also move this script to specific folders in your system (`bash` PATH) such that you will be able to run it simply as `statgen-setup` without having to type in the path `~/Downloads`. One possibility is to install it to where `sos` program is installed. To do so, first type `which sos` to see the path where `sos` is installed to. Then you can move `statgen-setup` script to that same path (either via `mv` command on the terminal, or cut and paste it through the file manager in your operating system).
+```
+chmod +x statgen-setup
+```
+
+to make this script executable. You should now be able to run this script in the command terminal as `./statgen-setup` from the directory it is downloaded to. Please test it by typing `./statgen-setup -h` to output the help information for this script.
+
+You can also move this script to specific folders in your system (`bash` PATH) such that you will be able to run it simply as `statgen-setup` without having to type in the path e.g. `./`. One possibility is to install it to where `sos` program is installed. To do so, first type `which sos` to see the path where `sos` is installed to. Then you can move `statgen-setup` script to that same path (either via `mv` command on the terminal, or cut and paste it through the file manager in your operating system).
 
 # Option 1: Launch exercise in JupyterLab
 
