@@ -58,6 +58,7 @@ This is the only option for exercises written in IPython Notebooks (although Jup
 - `finemap`
 - `ldpred2`
 - `vat`
+- `pseq`
 - `regenie`
 
 To launch, for example `finemap` exercise in JupyterLab, run from the command terminal:
@@ -102,7 +103,7 @@ currently not supported (requires `xelatex` which we don't install in our server
 
 # Option 2: run exercise from command shell
 
-Currently, the following tutorials are only available from command terminal:
+**In addition to** tutorials available from JupyterLab as described above, the following tutorials are available from command terminal:
 
 - `annovar`
 - `epistasis`
@@ -113,7 +114,6 @@ Currently, the following tutorials are only available from command terminal:
 - `pleiotropy`
 - `nps`
 - `popgen`
-- `pseq`
 - `regression`
 - `slink`
 
