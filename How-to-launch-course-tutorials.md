@@ -41,7 +41,7 @@ Please open a command terminal on your computer. For Mac users please type "term
 
 ### Install Python 3 environment via `miniconda3`
 
-We suggest installing Python 3 through [the Bash version of `miniconda3`](https://docs.conda.io/en/latest/miniconda.html). After you download the installation package, please open up your command terminal, navigate to the folder the installer is located (via `cd` command). You should find the installer in the folder under the name like `Miniconda3-latest-MacOSX-x86_64.sh` for Mac OS, or `Miniconda3-py39_4.10.3-Windows-x86_64.exe` for Windows OS. The installation commands below assume a Mac installer but the same should work for Windows 10+ Power Shell environment:
+We suggest installing Python 3 through [the command line version of `miniconda3`](https://docs.conda.io/en/latest/miniconda.html). After you download the installation package, please open up your command terminal, navigate to the folder the installer is located (via `cd` command). You should find the installer in the folder under the name like `Miniconda3-latest-MacOSX-x86_64.sh` for Mac OS, or `Miniconda3-py39_4.10.3-Windows-x86_64.exe` for Windows OS. The installation commands below assume a Mac installer but the same should work for Windows 10+ Power Shell environment:
 
 ```
 chmod +x Miniconda3-latest-MacOSX-x86_64.sh
