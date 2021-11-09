@@ -37,6 +37,8 @@ A few notes for Mac users:
 
 SoS requires Python 3. If your computer already has Python 3 and has the `pip` module installed with Python 3, you may skip the next section on `miniconda3`.
 
+Please open a command terminal on your computer. For Mac users please type "terminal" in your Application home page and click on the app that shows up. For Windows 10+ users please type in the Start menu "power shell" and click on the shell icon that shows up.
+
 ### Install Python 3 environment via `miniconda3`
 
 We suggest installing Python 3 through [the Bash version of `miniconda3`](https://docs.conda.io/en/latest/miniconda.html). After you download the installation package, please open up your command terminal, navigate to the folder the installer is located (via `cd` command). You should find the installer in the folder under the name like `Miniconda3-latest-MacOSX-x86_64.sh` for Mac OS, or `Miniconda3-py39_4.10.3-Windows-x86_64.exe` for Windows OS. The installation commands below assume a Mac installer but the same should work for Windows 10+ Power Shell environment:
