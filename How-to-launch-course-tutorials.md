@@ -21,7 +21,7 @@ You can run the exercise either through JuptyerLab or through a command interfac
 
 We use [`docker`](https://docker.com) to configure the tutorial software environment, and a script called `statgen-setup`, written in [`SoS` language](https://vatlab.github.io/sos-docs/) to initialize the docker containers for running the tutorials. If you use your own computer, e.g. a Mac or Linux laptop, you need to install `docker` and `SoS`, as well as the `statgen-setup` script. 
 
-**Instructions below are tested on Mac and Linux computers. Currently we do not offer support to running under Windows, although everything should still work with Windows computers where there is a pre-configured command terminal environment. Savvy Windows users should still be able to set it up on their Windows machines by following and adapting these instructions.**
+**Instructions below are tested on Mac and Linux computers. Currently we do not offer support to running under Windows, although it will still work for a Windows running the [WSL](https://docs.microsoft.com/en-us/windows/wsl/install) subsystem. Windows users can follow the WSL installation instructions to configure their Windows system, before returning to the installation instructions below.**
 
 ## Install Docker
 
@@ -116,6 +116,16 @@ We have the server configured to make it possible to export a notebook as `docx`
 to your local computer. To do this, simply click on `File` button as shown above, then `Export Notebook As -> Export Notebook to Docx`. Notice that PDF format export is
 currently not supported (requires `xelatex` which we don't install in our server).
 
+## A note for course users on our cloud server
+
+We terminate the JupyterLab container instances periodically to maintain the cloud server at a reasonable load. Currently this is configured to happen daily at midnight. The files generated from the tutorials will still be saved to the hard drive, but data in the memory will be lost. This includes the `bash` environments and `R` variables for relevant exercises. You can always resume your previous analysis with a new container instance, but you'll have to reset some of these variables. For example for `ldpred2` exercise, the variable:
+
+```
+work_dir="height_results"
+```
+
+at the beginning of the exercise needs to be reset every time the JupyterLab instance restarts.
+
 # Option 2: run exercise from command shell
 
 **In addition to** tutorials available from JupyterLab as described above, the following tutorials are available from command terminal:
@@ -149,7 +159,8 @@ You should see data files under this directory. You can start working on the tut
 
 When you are done with the tutorial just type `exit` to exit. If you log in again, your session should resume unless the container has been terminated externally. If you want to fresh restart the container you can add `--restart` switch to the command above.
 
-**Note: the container may be killed periodically to maintain the server at a reasonable load. Any changes you make outside this folder will be lost.**
+Notice that `work` folder is mounted to the physical hard drive of the computer system as a folder under your `HOME` directory. Only the files under this `work` folder will be saved to your computer. Files outside `work` will be temporarily saved to the docker container instance and will be lost if you terminate or restart the docker container.
+
 
 # For shared Linux account
 
