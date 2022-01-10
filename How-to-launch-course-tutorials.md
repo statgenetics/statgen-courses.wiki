@@ -7,11 +7,11 @@ You will be provided with the username and address to connect to a cloud server 
 On MacOS and Linux, this is done using the terminal program and running 
 
 ```
-ssh student##@rock##.statgen.us
+ssh student_##@agm#.statgen.us
 ```
-where the `##` are the numbers provided to you for your account.  After running this command, you'll be prompted for your password.
+where the `#` are the numbers provided to you for your account.  After running this command, you'll be prompted for your password.
 
-On Windows, using `putty`, connect to the host `rock##.statgen.us`, again where `##` have been provided; when you connect, you will then be prompted for your username and then your password.
+On Windows, using `putty`, connect to the host `agm#.statgen.us`, again where `#` have been provided; when you connect, you will then be prompted for your username and then your password.
 
 You will then land in a shell environment ready to launch the exercises.
 
