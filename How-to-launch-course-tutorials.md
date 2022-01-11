@@ -93,12 +93,7 @@ In this example it is ` http://207.246.125.18/student_12/finemap`. Please copy t
 
 ![jupyter](https://github.com/statgenetics/statgen-courses/wiki/images/jupyter.png)
 
-The left panel of the JupyterLab displays all files available. If you see IPython notebooks (`.ipynb` files) displayed, you can click on them to launch and run the tutorial directly from these notebooks. Otherwise, please click on the PDF documents (`.pdf` files) to show them in the browser, and follow the instructions to run them in the terminal console that you can launch from JupyterLab. **If the left panel is empty, please open a terminal console from JupyterLab and run `get-data` to download and deploy the tutorial material**. Currently, the following exercise requires the additional `get-data` run:
-
-- `ldpred2`
-- `regenie`
-
-It may take a while for `get-data` command to load the data. Please wait to start the tutorials until after the command is complete.
+The left panel of the JupyterLab displays all files available. If you see IPython notebooks (`.ipynb` files) displayed, you can click on them to launch and run the tutorial directly from these notebooks. Otherwise, please click on the PDF documents (`.pdf` files) to show them in the browser, and follow the instructions to run them in the terminal console that you can launch from JupyterLab. **In some tutorials you will see a `README` file that prompts you to open a terminal console from JupyterLab and run `get-data` to download and deploy the tutorial material**. It may take a while for `get-data` command to load the data. Please wait to start the tutorials until after the command is complete.
 
 **How to launch terminal console from JupyterLab:**
 
@@ -155,7 +150,7 @@ cd work
 
 ![terminal_shell](https://github.com/statgenetics/statgen-courses/wiki/images/shell.png)
 
-You should see data files under this directory. You can start working on the tutorials now by copy-paste text from handouts (PDF, HTML or Ipython notebook format), or by typing in the commands directly.
+If you do not see data files under this directory, that means the data is too large to warrant preloading them to the docker image. Please run `get-data` command to download them (it may take a while). You can then start working on the tutorials now by copy-paste text from handouts (PDF, HTML or Ipython notebook format), or by typing in the commands directly.
 
 When you are done with the tutorial just type `exit` to exit. If you log in again, your session should resume unless the container has been terminated externally. If you want to fresh restart the container you can add `--restart` switch to the command above.
 
