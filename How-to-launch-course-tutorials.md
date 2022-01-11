@@ -150,7 +150,7 @@ cd work
 
 ![terminal_shell](https://github.com/statgenetics/statgen-courses/wiki/images/shell.png)
 
-If you do not see data files under this directory, that means the data is too large to warrant preloading them to the docker image. Please run `get-data` command to download them (it may take a while). You can then start working on the tutorials now by copy-paste text from handouts (PDF, HTML or Ipython notebook format), or by typing in the commands directly.
+If you do not see data files under this directory, that means the data is too large to warrant preloading them to the docker image. **Please run `get-data` command to download them (it may take a while).** You can then start working on the tutorials now by copy-paste text from handouts (PDF, HTML or Ipython notebook format), or by typing in the commands directly.
 
 When you are done with the tutorial just type `exit` to exit. If you log in again, your session should resume unless the container has been terminated externally. If you want to fresh restart the container you can add `--restart` switch to the command above.
 
