@@ -23,6 +23,19 @@ We use [`docker`](https://docker.com) to configure the tutorial software environ
 
 **Instructions below are tested on Mac and Linux computers. Currently we do not offer support to running under Windows, although it will still work for a Windows running the [Windows Subsystem for Linux (WSL)](https://docs.microsoft.com/en-us/windows/wsl/install). Windows users can follow the WSL installation instructions to configure their Windows system, before returning to the installation instructions below.**
 
+## Video illustrations
+
+To facilitate users setting up their computer for the course exercises, we have prepared video instructions available on YouTube. 
+
+### Install WSL2 (for Windows), Docker, Conda and SoS
+
+[![installation](https://img.youtube.com/vi/sxv45NCSFMk/0.jpg)](https://www.youtube.com/watch?v=sxv45NCSFMk)
+
+### Launch tutorials
+
+[![launch](https://img.youtube.com/vi/OgHvRVtIIog/0.jpg)](https://www.youtube.com/watch?v=OgHvRVtIIog)
+
+
 ## Install Docker
 
 Please download the [docker installer](https://docs.docker.com/get-docker/) for your operating system, and follow the instructions from the download page to install Docker. 
