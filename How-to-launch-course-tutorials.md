@@ -23,19 +23,6 @@ We use [`docker`](https://docker.com) to configure the tutorial software environ
 
 **Instructions below are tested on Mac and Linux computers. Currently we do not offer support to running under Windows, although it will still work for a Windows running the [Windows Subsystem for Linux (WSL)](https://docs.microsoft.com/en-us/windows/wsl/install). Windows users can follow the WSL installation instructions to configure their Windows system, before returning to the installation instructions below.**
 
-## Video illustrations
-
-To facilitate users setting up their computer for the course exercises, we have prepared video instructions available on YouTube. 
-
-### Install WSL2 (for Windows), Docker, Conda and SoS
-
-[![installation](https://img.youtube.com/vi/sxv45NCSFMk/0.jpg)](https://www.youtube.com/watch?v=sxv45NCSFMk)
-
-### Launch tutorials
-
-[![launch](https://img.youtube.com/vi/OgHvRVtIIog/0.jpg)](https://www.youtube.com/watch?v=OgHvRVtIIog)
-
-
 ## Install Docker
 
 Please download the [docker installer](https://docs.docker.com/get-docker/) for your operating system, and follow the instructions from the download page to install Docker. 
@@ -78,6 +65,7 @@ chmod +x statgen-setup
 to make this script executable. You should now be able to run this script in the command terminal as `./statgen-setup` from the directory it is downloaded to. Please test it by typing `./statgen-setup -h` to output the help information for this script.
 
 You can also move this script to specific folders in your system (`bash` PATH) such that you will be able to run it simply as `statgen-setup` without having to type in the path e.g. `./`. One possibility is to install it to where `sos` program is installed. To do so, first type `which sos` to see the path where `sos` is installed to. Then you can move `statgen-setup` script to that same path (either via `mv` command on the terminal, or cut and paste it through the file manager in your operating system).
+
 
 # Option 1: Launch exercise in JupyterLab
 
@@ -180,3 +168,20 @@ statgen-setup login --tutorial <tutorial> --my-name <my-name>
 ```
 
 where `<tutorial>` is one of the available tutorials. `<my-name>` is any (unique) identification of your choice that should not conflict with the choice of another user if you share a computer. If you have your unique Linux user accounts, you can leave it unspecified. 
+
+
+# Video illustrations
+
+To facilitate users setting up their computer for the course exercises, we have prepared video instructions available on YouTube. 
+
+## Install WSL2 (for Windows), Docker, Conda and SoS
+
+[![installation](https://img.youtube.com/vi/sxv45NCSFMk/0.jpg)](https://www.youtube.com/watch?v=sxv45NCSFMk)
+
+## Launch tutorials
+
+[![launch](https://img.youtube.com/vi/OgHvRVtIIog/0.jpg)](https://www.youtube.com/watch?v=OgHvRVtIIog)
+
+# Get help
+
+Please open a ticket in our issue tracker if you have any difficulty setting up your system: https://github.com/statgenetics/statgen-courses/issues We will help you trouble-shoot. 
