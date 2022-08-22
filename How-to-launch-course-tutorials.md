@@ -174,7 +174,7 @@ where `<tutorial>` is one of the available tutorials. `<my-name>` is any (unique
 
 To facilitate users setting up their computer for the course exercises, we have prepared video instructions available on YouTube. 
 
-## Install WSL2 (for Windows), Docker, Conda and SoS
+## Install WSL2 (for Windows), Docker (Windows and Mac), Conda (Windows and Mac) and SoS (Windows and Mac)
 
 [![installation](https://img.youtube.com/vi/sxv45NCSFMk/0.jpg)](https://www.youtube.com/watch?v=sxv45NCSFMk)
 
