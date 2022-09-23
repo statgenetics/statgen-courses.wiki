@@ -23,6 +23,8 @@ We use [`docker`](https://docker.com) to configure the tutorial software environ
 
 **Instructions below are tested on Mac and Linux computers. Currently we do not offer support to running under Windows, although it will still work for a Windows running the [Windows Subsystem for Linux (WSL)](https://docs.microsoft.com/en-us/windows/wsl/install). Windows users can follow the WSL installation instructions to configure their Windows system, before returning to the installation instructions below.**
 
+To open up JupyterLab server on Windows, it is recommended that a modern web browser be used, eg Edge instead of Internet Explorer.
+
 ## Install Docker
 
 Please download the [docker installer](https://docs.docker.com/get-docker/) for your operating system, and follow the instructions from the download page to install Docker. 
