@@ -184,6 +184,10 @@ To facilitate users setting up their computer for the course exercises, we have 
 
 [![installation MacOS](https://img.youtube.com/vi/DRCDNBlxZ-w/0.jpg)](https://www.youtube.com/watch?v=DRCDNBlxZ-w)
 
+## Install Docker, Conda and SoS on Ubuntu Linux
+
+[![installation Ubuntu Linux](https://img.youtube.com/vi/3K-sGzxsyK0/0.jpg)](https://www.youtube.com/watch?v=3K-sGzxsyK0)
+
 ## Launch tutorials
 
 [![launch](https://img.youtube.com/vi/OgHvRVtIIog/0.jpg)](https://www.youtube.com/watch?v=OgHvRVtIIog)
