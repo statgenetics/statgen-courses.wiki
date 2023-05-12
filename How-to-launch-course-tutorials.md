@@ -17,7 +17,7 @@ You will then land in a shell environment ready to launch the exercises.
 
 You can run the exercise either through JuptyerLab or through a command interface. Both options are discussed below. **We recommend Option 1 when possible, but you can use Option 2 as plan B if the JupyterLab interface does not work as expected** (typically due to low available memory in the cloud server).
 
-# Alternative to cloud server: use your own computer
+# Use your own computer
 
 We use [`docker`](https://docker.com) to configure the tutorial software environment, and a script called `statgen-setup`, written in [`SoS` language](https://vatlab.github.io/sos-docs/) to initialize the docker containers for running the tutorials. If you use your own computer, e.g. a Mac or Linux laptop, you need to install `docker` and `SoS`, as well as the `statgen-setup` script. 
 
