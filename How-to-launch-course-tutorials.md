@@ -37,24 +37,26 @@ A few notes for Mac users:
 
 ## Install SoS
 
-SoS requires Python 3. If your computer already has Python 3 and has the `pip` module installed with Python 3, you may skip the next section on `miniconda3`.
+SoS requires Python 3. You may skip the next section on `micromamba` if:
 
-Please open a command terminal on your computer. For Mac users please type "terminal" in your Application home page and click on the app that shows up. 
+1. your computer already has Python 3 and has the `pip` module installed with Python 3; or
+2. you already have a `conda` package manager installed with Python 3, (eg, `micromamba`, `anaconda`, `miniconda`), have worked with `conda` in the past and knows how to install software from `conda-forge`.
 
-### Install Python 3 environment via `miniconda3`
+To install SoS, please open a command terminal on your computer. For Mac users please type "terminal" in your Application home page and click on the app that shows up. 
 
-We suggest installing Python 3 through [the command line version of `miniconda3`](https://docs.conda.io/en/latest/miniconda.html). After you download the installation package, please open up your command terminal, navigate to the folder the installer is located (via `cd` command, eg `cd ~/Downloads`). You should find the installer in the folder under the name like `Miniconda3-latest-MacOSX-x86_64.sh` for Mac OS. The installation commands below assume a Mac installer but it should work similarly for Linux or Windows WSL users:
+### Install Python 3 environment via `micromamba`
+
+For those who needs to install Python 3 from scratch, we suggest installing Python 3 and SoS through [`micromamba`](https://mamba.readthedocs.io/en/latest/user_guide/micromamba.html). To do so, copy and paste this line to your terminal:
 
 ```
-chmod +x Miniconda3-latest-MacOSX-x86_64.sh
-./Miniconda3-latest-MacOSX-x86_64.sh
+"${SHELL}" <(curl -L micro.mamba.pm/install.sh)
 ```
 
-Follow the prompts to install. After installation is complete, you need to open up a new terminal window for the new `conda` environment to take effect. You can type in the command terminal `which conda` to verify the installation. You should see an output of the path at which `miniconda3` is installed.
+Follow the prompts to install. After installation is complete, you need to open up a new terminal window for the installation to take effect. You can type in the command terminal `micromamba -h` to verify the installation. You should see some output which indicates that installation is successful.
 
 ### Install SoS via `pip`
 
-The `pip` module for Python 3 should be available if you have installed `miniconda3` or other equivalent packages. To install SoS, please type in command terminal `pip install sos` to download the software from the Internet and install it. To verify the installation please type `sos -h` you should see valid output showing the command interface of the `sos` program.
+The `pip` module for Python 3 should be available if you have installed `miniconda3` or other equivalent packages. To install SoS, please type in command terminal `pip install sos` to download the latest software and install it. To verify the installation please type `sos -h` you should see valid output showing the command interface of the `sos` program.
 
 ## Install `statgen-setup` script
 
