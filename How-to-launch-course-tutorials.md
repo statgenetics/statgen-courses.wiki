@@ -54,9 +54,25 @@ For those who needs to install Python 3 from scratch, we suggest installing Pyth
 
 Follow the prompts to install. After installation is complete, you need to open up a new terminal window for the installation to take effect. You can type in the command terminal `micromamba -h` to verify the installation. You should see some output which indicates that installation is successful.
 
+Next you can type:
+
+```
+micromamba activate
+```
+
+to activate the `base` environment, and use
+
+```
+micromamba install pip
+```
+
+to install `pip`.
+
+**Notice: every time you open a new terminal you need to first type `micromamba activate` to load this base Python 3 environment installed by `micromamba`, which will allow you to install and run commands necessary to launch the course material, as you will find in the rest of the document.**
+
 ### Install SoS via `pip`
 
-The `pip` module for Python 3 should be available if you have installed `miniconda3` or other equivalent packages. To install SoS, please type in command terminal `pip install sos` to download the latest software and install it. To verify the installation please type `sos -h` you should see valid output showing the command interface of the `sos` program.
+If you have the `pip` module for Python 3 you can install SoS using should be available if you have installed `micromamba` or other equivalent software environment. To install SoS, please type in command terminal `pip install sos` to download the latest software and install it. To verify the installation please type `sos -h` you should see valid output showing the command interface of the `sos` program.
 
 ## Install `statgen-setup` script
 
