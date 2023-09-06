@@ -126,6 +126,51 @@ Then your Terminal console should be launched:
 
 ![terminal](https://github.com/statgenetics/statgen-courses/wiki/images/terminal_console.png)
 
+## Trouble-shoot
+
+### `failed to read docker file`
+
+When running:
+```shell
+./statgen-setup launch --tutorial regenie
+```
+
+If you encounter this error:
+```plain
+INFO: Running launch_1: 
+INFO: launch_1 (index=0) is ignored due to saved signature
+INFO: launch_1 output:  /Users/rui/.cache/cull_idle_servers.py /Users/rui/.cache/jupyterhub_config.py
+INFO: Running launch_2: 
+[+] Building 0.0s (2/2) FINISHED                                                                            
+ => ERROR [internal] load build definition from tmp3oh4c6y2.sh                                                          0.0s
+ => => transferring dockerfile: 105B                                                                       0.0s
+ => [internal] load .dockerignore                                                                         0.0s
+
+ => => transferring context: 2B                                                                          0.0s
+------
+
+ > [internal] load build definition from tmp3oh4c6y2.sh:
+
+------
+
+failed to solve with frontend dockerfile.v0: failed to read dockerfile: error from sender: open /private/var/folders/1h/_nt0sxws2rj37y_w2tpb44y80000gq/T/TemporaryItems: operation not permitted
+ERROR: launch_2 (id=cc97711143d7f614) returns an error.
+ERROR: [launch_2]: [0]: 
+Failed to execute docker build . --tag regenie_rui -f /Users/rui/.sos/eb839d5e4ef45b46/launch_2_0_38f1fc07.sh
+
+exitcode=1, workdir=/Users/rui/.cache
+---------------------------------------------------------------------------
+
+[launch]: Exits with 1 pending step (launch_3)
+```
+
+Solution: [(reference)](https://stackoverflow.com/questions/64221861/an-error-failed-to-solve-with-frontend-dockerfile-v0) Open your terminal and run:
+```shell
+export DOCKER_BUILDKIT=0
+export COMPOSE_DOCKER_CLI_BUILD=0
+```
+
+
 ## Convert & Save tutorials to MS Word format
 
 We have the server configured to make it possible to export a notebook as `docx` file (MS Word format) 
