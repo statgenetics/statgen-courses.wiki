@@ -165,7 +165,12 @@ Please copy that URL to your web browser. Your JupyterLab server should start li
 
 <img width="1512" alt="image" src="https://github.com/statgenetics/statgen-courses/assets/51805224/aabdb8ee-ca8a-4aed-9574-3ae35709da9b">
 
-Please open a `Terminal` under `Other` in the launcher window, and type `get-data`. This is to download all the data required to run the tutorials. It may take a while for `get-data` command to load the data. Please wait to start the tutorials until after the command is complete.
+
+Please open a `Terminal` under `Other` in the launcher window, and run
+```
+get-data
+``` 
+This is to download all the data required to run the tutorials. It may take a while for `get-data` command to load the data. Please wait to start the tutorials until after the command is complete.
 
 The tutorials are in the same structure as described in section **Running on a pre-configured cloud server**. Please follow the same instructions described before to launch the exercises.
 
