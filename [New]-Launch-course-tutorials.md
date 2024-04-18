@@ -7,9 +7,9 @@ This will be the JupyterLab interface once you open the URL,
 
 <img width="1510" alt="image" src="https://github.com/statgenetics/statgen-courses/assets/51805224/2e1cb821-f8cd-4e58-8094-644c1b56d6cd">
 
-The left panel of the JupyterLab displays all files available. Currently, you are seeing a list of folders for the exercises that we support for the course. Exercises in the `archive` folder were used in courses from previous years, and are no longer being tested.
+The left panel of the JupyterLab displays all files available. Currently, you are seeing a list of folders for the exercises that we support for the course. Exercises in the `archive` folder were used in courses from previous years and are no longer being tested.
 
-On the right panel, you can see a launcher window where you can choose to launch a `Notebook` or a `Console` of a different kernel, or a command line `Terminal`.
+On the right panel, you can see a launcher window where you can choose to launch a `Notebook` or a `Console` of different kernels, or a command `Terminal`.
 
 ## Tutorial commands available in IPython notebook 
 
