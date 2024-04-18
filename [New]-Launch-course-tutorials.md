@@ -171,6 +171,8 @@ The tutorials are in the same structure as described in section **Running on a p
 
 ### A note on `Annovar`
 
+We cannot install ANNOVAR program due to license restriction. Exercise involving ANNOVAR annotations will not work unless you manually install ANNOVAR to the /home/jovyan/.pixi/bin folder of the tutorials. Please find relavent information [here].(https://annovar.openbioinformatics.org/en/latest/user-guide/download/)
+
 # Video illustrations
 
 To facilitate users setting up their computer for the course exercises, we have prepared video instructions available on YouTube. 
