@@ -147,4 +147,4 @@ to make this script executable. You should now be able to run this script in the
 You can also move this script to specific folders in your system (`bash` PATH) such that you will be able to run it simply as `statgen-setup` without having to type in the path e.g. `./`. One possibility is to install it to where `sos` program is installed. To do so, first type `which sos` to see the path where `sos` is installed to. Then you can move `statgen-setup` script to that same path (either via `mv` command on the terminal, or cut and paste it through the file manager in your operating system).
 
 
-### Launching a Jupyter Notebook
+## Launching a Jupyter Notebook
