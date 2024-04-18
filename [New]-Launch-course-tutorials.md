@@ -2,6 +2,8 @@ Our course tutorials are available via two options: a pre-configured cloud serve
 
 # Running on a pre-configured cloud server
 At the beginning of the course, you will receive a URL to access the JupyterLab interface directly from your web browser. We have already pre-installed all the software and packages needed to run the tutorials. The tutorial commands are available in their respective folders, in either of two formats: Jupyter Notebooks or text files. Detailed explanations for each format will be provided in the following sections.
+
+This will be the JupyterLab interface once you open the URL,
 <img width="1510" alt="image" src="https://github.com/statgenetics/statgen-courses/assets/51805224/2e1cb821-f8cd-4e58-8094-644c1b56d6cd">
 
 The left panel of the JupyterLab displays all files available. Currently, you are seeing a list of folders for the exercises that we support for the course. Exercises in the `archive` folder were used in courses from previous years, and are no longer being tested.
