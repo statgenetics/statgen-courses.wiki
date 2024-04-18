@@ -1,7 +1,7 @@
-Our course tutorials are available via two options: a pre-configured cloud server or docker images with pre-installed software and data. In both cases, you will be able to launch and work with all exercises using JupyterLab.
+Our course tutorials are available via two options: a pre-configured cloud server or docker images with pre-installed software and utility to download data. In both cases, you will be able to launch and work with all exercises using JupyterLab.
 
 # Running on a pre-configured cloud server
-At the beginning of the course, you will receive a URL to access the JupyterLab interface. Please copy and paste the URL to your web browser. We have already pre-installed all the software and packages needed to run the tutorials. The tutorial commands are available in their respective folders, in either of two formats: Jupyter Notebooks or text files. Detailed explanations for each format will be provided in the following sections.
+At the beginning of the course, you will receive a URL to access the JupyterLab interface. Please copy and paste the URL to your web browser. We have already pre-configured all the software and data needed to run the tutorials. The tutorial commands are available in their respective folders, in either of two formats: Jupyter Notebooks or text files. Detailed explanations for each format will be provided in the following sections.
 
 This will be the JupyterLab interface once you open the URL,
 
@@ -74,8 +74,7 @@ ERROR: regenie_qc (id=387a6c10b5d599d9) returns an error.
 ERROR: [regenie_qc (regenie_qc)]: [0]: Failed to obtain lock /tmp/jovyan/.sos/ae7fddb7f73ac3ee.lock for input regenie_statgen_mwe/1000G.EUR.mwe.pruned.bed and output /home/jovyan/handson-tutorials/contents/regenie/output_vc/cache/1000G.EUR.mwe.pruned.qc_pass.id /home/jovyan/handson-tutorials/contents/regenie/output_vc/cache/1000G.EUR.mwe.pruned.qc_pass.snplist. It is likely that these files are protected by another SoS process or concurrant task that is generating the same set of files. Please manually remove the lockfile if you are certain that no other process is using the lock.
 ```
 
-This may happen when you run code chunks containing `sos run pipeline/regenie.ipynb xxx`. Simply re-run the chunk where you receive this error.
-
+This may happen when you run code chunks containing `sos run pipeline/regenie.ipynb`. It happens sometimes because of disk latency on the cloud server that created unnecessary file locks. Simply re-run the chunk where you receive this error; or, run in your command line terminal `rm -rf /tmp/jovyan/.sos/*` to remove all lock files. 
 
 # Running on local computer
 
