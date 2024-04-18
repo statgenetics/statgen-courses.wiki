@@ -4,6 +4,7 @@ Our course tutorials are available via two options: a pre-configured cloud serve
 At the beginning of the course, you will receive a URL to access the JupyterLab interface directly from your web browser. We have already pre-installed all the software and packages needed to run the tutorials. The tutorial commands are available in their respective folders, in either of two formats: Jupyter Notebooks or text files. Detailed explanations for each format will be provided in the following sections.
 
 This will be the JupyterLab interface once you open the URL,
+
 <img width="1510" alt="image" src="https://github.com/statgenetics/statgen-courses/assets/51805224/2e1cb821-f8cd-4e58-8094-644c1b56d6cd">
 
 The left panel of the JupyterLab displays all files available. Currently, you are seeing a list of folders for the exercises that we support for the course. Exercises in the `archive` folder were used in courses from previous years, and are no longer being tested.
@@ -11,16 +12,139 @@ The left panel of the JupyterLab displays all files available. Currently, you ar
 On the right panel, you can see a launcher window where you can choose to launch a `Notebook` or a `Console` of a different kernel, or a command line `Terminal`.
 
 ## Tutorial commands available in IPython notebook 
-Currently available tutorials based on IPython Notebooks are:
-<!DOCTYPE html><br class="Apple-interchange-newline">
-Exercise / folder name | IPython Notebook
--- | --
-finemapping | finemapping.ipynb,  finemapping_answers.ipynb
-ldpred2 | ldpred2_example.ipynb
-multivariate_finemapping | multivariate_finemapping.ipynb
-ngs_qc_annotation | NGS_QC_Annotation.ipynb
-plink | plink_Data_QC.ipynb plink_Substurcture.ipynb
-regenie | regenie_example.ipynb
-statgen_basic | statgen_equations.ipynb
-twas | multivariate_prediction.ipynb
 
+Currently available tutorials based on IPython Notebooks:
+| Exercise / folder name | IPython Notebook name| 
+|        :---:           |        :---:         |
+| finemapping | finemapping.ipynb,  finemapping_answers.ipynb|
+|ldpred2 | ldpred2_example.ipynb|
+|multivariate_finemapping | multivariate_finemapping.ipynb|
+|ngs_qc_annotation | NGS_QC_Annotation.ipynb|
+|plink | plink_Data_QC.ipynb plink_Substurcture.ipynb|
+|regenie | regenie_example.ipynb|
+|statgen_basic | statgen_equations.ipynb |
+|twas | multivariate_prediction.ipynb |
+
+## Tutorial commands available in text files
+
+Currently available tutorial with commands provided in text files:
+
+| Exercise / folder name | Text file name| 
+|        :---:           |        :---:         |
+| basic_plink_r_nothnagel | plink_r_commands.txt |
+| epistasis | epistasis_commands.txt |
+| fastlmm_gcta | FASTLMM_GCTA_commands.txt |
+| mendelian_randomization | MR_exercise_TwoSampleMR.R |
+| pleiotropy | pleiotropy_commands.txt |
+| popgen_nothnagel | popgen_drift.R, popgen_selection.R, genepi_popgen.q |
+| regression_nothnagel | regression.R, multifactorial_script.txt |
+
+Since commands for most of the exercises are written in a mix of bash and R, we recommended launching a `SoS Notebook`. This is because `SoS Notebook` allows you to change kernels for each code chunk, which prevents the confusion of opening multiple notebooks or consoles.
+
+To launch a new `SoS Notebook`, simply select `SoS` under the `Notebook` section in the launcher window, and you will be able to select kernels for each code chunk on the top right corner,
+
+<img width="1508" alt="image" src="https://github.com/statgenetics/statgen-courses/assets/51805224/319a3e19-a6ce-41f2-992a-24d219a1c51b">
+
+## Trouble shoot
+
+### Epistasis
+
+If you are running the exercise in an jupyter notebook, the plink commands will be stuck for part of the analysis. This is because this command:
+
+``` bash
+more plink.assoc
+```
+
+is used to read the result interactively in a console or terminal. You can either run this line separately in console or terminal, or change to 
+
+```bash
+head plink.assoc
+```
+
+to read the beginning of the file.
+
+
+
+### Regenie
+
+When running the exercise, you may receive the following error:
+
+```
+ERROR: regenie_qc (id=387a6c10b5d599d9) returns an error.
+ERROR: [regenie_qc (regenie_qc)]: [0]: Failed to obtain lock /tmp/jovyan/.sos/ae7fddb7f73ac3ee.lock for input regenie_statgen_mwe/1000G.EUR.mwe.pruned.bed and output /home/jovyan/handson-tutorials/contents/regenie/output_vc/cache/1000G.EUR.mwe.pruned.qc_pass.id /home/jovyan/handson-tutorials/contents/regenie/output_vc/cache/1000G.EUR.mwe.pruned.qc_pass.snplist. It is likely that these files are protected by another SoS process or concurrant task that is generating the same set of files. Please manually remove the lockfile if you are certain that no other process is using the lock.
+```
+
+This may happen when you run code chunks containing `sos run pipeline/regenie.ipynb xxx`. Simply re-run the chunk where you receive this error.
+
+
+# Running on local computer
+
+We use [`[docker](https://docker.com/)`](https://docker.com) to configure the tutorial software environment, and a script called [`[statgen-setup](https://raw.githubusercontent.com/statgenetics/statgen-courses/master/src/statgen-setup)`](https://raw.githubusercontent.com/statgenetics/statgen-courses/master/src/statgen-setup), written in [`SoS` language](https://vatlab.github.io/sos-docs/) to initialize the docker containers for running the tutorials. If you use your own computer, e.g. a Mac or Linux laptop, you need to install `docker` and `SoS`, as well as the `statgen-setup` script. 
+
+**Instructions below are tested on Mac and Linux computers. Currently we do not offer support to running under Windows, although it will still work for a Windows running the [[Windows Subsystem for Linux (WSL)](https://docs.microsoft.com/en-us/windows/wsl/install)](https://docs.microsoft.com/en-us/windows/wsl/install). Windows users can follow the WSL installation instructions to configure their Windows system, before returning to the installation instructions below.**
+
+To open up JupyterLab server on Windows, it is recommended that a modern web browser be used, eg Edge instead of Internet Explorer.
+
+## Install Docker
+
+Please download the [[docker installer](https://docs.docker.com/get-docker/)](https://docs.docker.com/get-docker/) for your operating system, and follow the instructions from the download page to install Docker. 
+
+A few notes for Mac users:
+
+1. After Docker is installed, please click on the Docker icon (found in your `Applications`) to turn on the Docker Engine. You will need to use your user account at https://hub.docker.com/ to login to your Docker client in order to access imaged released on dockerhub. If you do not have an account please register one and use it. 
+2. Every time you restart your machine you may need to restart Docker Engine manually if you would like to run the tutorials. You should see a whale-like icon on your task bar indicating that docker service is running on the background of your computer.
+3. To test if Docker is installed properly and is ready to use, please open up a command terminal (found in your `Applications`) and type `docker run hello-world`. You should see greeting messages output on the screen, indicating successful installation.
+
+## Install SoS
+
+SoS requires Python 3. You may skip the next section on `micromamba` if:
+
+1. your computer already has Python 3 and has the `pip` module installed with Python 3; or
+2. you already have a `conda` package manager installed with Python 3, (eg, `micromamba`, `anaconda`, `miniconda`), have worked with `conda` in the past and knows how to install software from `conda-forge`.
+
+To install SoS, please open a command terminal on your computer. For Mac users please type "terminal" in your Application home page and click on the app that shows up. 
+
+### Install Python 3 environment via `micromamba`
+
+For those who needs to install Python 3 from scratch, we suggest installing Python 3 and SoS through [`[micromamba](https://mamba.readthedocs.io/en/latest/user_guide/micromamba.html)`](https://mamba.readthedocs.io/en/latest/user_guide/micromamba.html). To do so, copy and paste this line to your terminal:
+
+```
+"${SHELL}" <(curl -L micro.mamba.pm/install.sh)
+```
+
+Follow the prompts to install. After installation is complete, you need to open up a new terminal window for the installation to take effect. You can type in the command terminal `micromamba -h` to verify the installation. You should see some output which indicates that installation is successful.
+
+Next you can type:
+
+```
+micromamba activate
+```
+
+to activate the `base` environment, and use
+
+```
+micromamba install pip
+```
+
+to install `pip`.
+
+**Notice: every time you open a new terminal you need to first type `micromamba activate` to load this base Python 3 environment installed by `micromamba`, which will allow you to install and run commands necessary to launch the course material, as you will find in the rest of the document.**
+
+### Install SoS via `pip`
+
+If you have the `pip` module for Python 3 you can install SoS using should be available if you have installed `micromamba` or other equivalent software environment. To install SoS, please type in command terminal `pip install sos` to download the latest software and install it. To verify the installation please type `sos -h` you should see valid output showing the command interface of the `sos` program.
+
+## Install `statgen-setup` script
+
+Please download this [`statgen-set` script](https://raw.githubusercontent.com/statgenetics/statgen-courses/master/src/statgen-setup), save it to your computer with filename `statgen-setup`. Then please open your command terminal, use `cd` command to navigate to where the file is downloaded and saved to (on Mac OS it should be `~/Downloads` by default), and run
+
+```
+chmod +x statgen-setup
+```
+
+to make this script executable. You should now be able to run this script in the command terminal as `./statgen-setup` from the directory it is downloaded to. Please test it by typing `./statgen-setup -h` to output the help information for this script.
+
+You can also move this script to specific folders in your system (`bash` PATH) such that you will be able to run it simply as `statgen-setup` without having to type in the path e.g. `./`. One possibility is to install it to where `sos` program is installed. To do so, first type `which sos` to see the path where `sos` is installed to. Then you can move `statgen-setup` script to that same path (either via `mv` command on the terminal, or cut and paste it through the file manager in your operating system).
+
+
+### Launching a Jupyter Notebook
