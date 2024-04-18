@@ -1,7 +1,7 @@
 Our course tutorials are available via two options: a pre-configured cloud server or docker images with pre-installed software and data. In both cases, you will be able to launch and work with all exercises using JupyterLab.
 
 # Running on a pre-configured cloud server
-At the beginning of the course, you will receive a URL to access the JupyterLab interface directly from your web browser. We have already pre-installed all the software and packages needed to run the tutorials. The tutorial commands are available in their respective folders, in either of two formats: Jupyter Notebooks or text files. Detailed explanations for each format will be provided in the following sections.
+At the beginning of the course, you will receive a URL to access the JupyterLab interface. Please copy and paste the URL to your web browser. We have already pre-installed all the software and packages needed to run the tutorials. The tutorial commands are available in their respective folders, in either of two formats: Jupyter Notebooks or text files. Detailed explanations for each format will be provided in the following sections.
 
 This will be the JupyterLab interface once you open the URL,
 
@@ -147,9 +147,29 @@ to make this script executable. You should now be able to run this script in the
 You can also move this script to specific folders in your system (`bash` PATH) such that you will be able to run it simply as `statgen-setup` without having to type in the path e.g. `./`. One possibility is to install it to where `sos` program is installed. To do so, first type `which sos` to see the path where `sos` is installed to. Then you can move `statgen-setup` script to that same path (either via `mv` command on the terminal, or cut and paste it through the file manager in your operating system).
 
 
-## Launching a Jupyter Notebook
+## Launching a JupyterLab
 
+To launch JupyterLab, please run from the command terminal:
+```
+./statgen-setup serve
+```
+You will see in the terminal that the script is dowloading files
 
+<img width="579" alt="image" src="https://github.com/statgenetics/statgen-courses/assets/51805224/06455996-1906-4fa2-9275-bd838ede6153">
+
+When it's done, you should see a line printed on the screen that contains a URL:
+
+<img width="1143" alt="image" src="https://github.com/statgenetics/statgen-courses/assets/51805224/2f7f9dcc-899a-4702-b000-ed67d6d0cb0c">
+
+Please copy that URL to your web browser. Your JupyterLab server should start like this:
+
+<img width="1512" alt="image" src="https://github.com/statgenetics/statgen-courses/assets/51805224/aabdb8ee-ca8a-4aed-9574-3ae35709da9b">
+
+Please open a `Terminal` under `Other` in the launcher window, and type `get-data`. This is to download all the data required to run the tutorials. It may take a while for `get-data` command to load the data. Please wait to start the tutorials until after the command is complete.
+
+The tutorials are in the same structure as described in section **Running on a pre-configured cloud server**. Please follow the same instructions described before to launch the exercises.
+
+### A note on `Annovar`
 
 # Video illustrations
 
