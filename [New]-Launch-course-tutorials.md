@@ -106,7 +106,7 @@ To install SoS, please open a command terminal on your computer. For Mac users p
 
 ### Install Python 3 environment via `micromamba`
 
-For those who needs to install Python 3 from scratch, we suggest installing Python 3 and SoS through [`[micromamba](https://mamba.readthedocs.io/en/latest/user_guide/micromamba.html)`](https://mamba.readthedocs.io/en/latest/user_guide/micromamba.html). To do so, copy and paste this line to your terminal:
+For those who needs to install Python 3 from scratch, we suggest installing Python 3 and SoS through [`micromamba`](https://mamba.readthedocs.io/en/latest/user_guide/micromamba.html). To do so, copy and paste this line to your terminal:
 
 ```
 "${SHELL}" <(curl -L micro.mamba.pm/install.sh)
