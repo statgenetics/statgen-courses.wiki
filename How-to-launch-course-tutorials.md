@@ -158,12 +158,6 @@ The tutorials are in the same structure as described in section **Running on a p
 
 ### A note on `ANNOVAR`
 
-
-
-n ask the course administrator to register the users at the course  and also put a note up on the website asking users of the exercise to register on your site.
-
-We can neither pre-install ANNOVAR program to our container, nor redistribute it, due to license restriction. Exercise involving ANNOVAR annotations will not work unless you manually install ANNOVAR to the `/home/jovyan/.pixi/bin` folder inside of this server. Please find 
-
 The [ANNOVAR software](https://annovar.openbioinformatics.org/en/latest/user-guide/download/) has a user license that prohibits redistribution of the software. Our team had obtained permission from the authors to redistribute ANNOVAR for educational purpose, limited to the context of this course and inside of the Docker image that we distribute with the computer tutorials. Users of tutorials involving ANNOVAR should fill up the [academic user registration form](https://www.openbioinformatics.org/annovar/annovar_download_form.php).
 
 # Video illustrations
