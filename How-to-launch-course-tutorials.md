@@ -163,7 +163,7 @@ Alternatively you can download and decompress ANNOVAR to `~/statgen_course_$USER
 
 To facilitate users setting up their computer for the course exercises, we have prepared video instructions available on YouTube. 
 
-**Please skip the part for conda and SoS installation as it is obsolete. Only use this videos for instruction on WSL2 and Docker installations**
+**Please skip the part for conda and SoS installation as it is obsolete, but it should be straightforward to follow from our text description earlier which is simpler than the steps recorded in the video. Please only use this videos for instruction on WSL2 and Docker installations**
 
 ## Install WSL2, Docker, Conda and SoS on Windows
 
