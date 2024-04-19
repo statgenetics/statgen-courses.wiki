@@ -1,13 +1,22 @@
 Our course tutorials are available via two options: a pre-configured cloud server or docker images with pre-installed software and utility to download data. In both cases, you will be able to launch and work with all exercises using JupyterLab.
 
 # Running on a pre-configured cloud server
-At the beginning of the course, you will receive a URL to access the JupyterLab interface. Please copy and paste the URL to your web browser. We have already pre-configured all the software and data needed to run the tutorials. The tutorial commands are available in their respective folders, in either of two formats: Jupyter Notebooks or text files. Detailed explanations for each format will be provided in the following sections.
+
+At the beginning of the course, you will be assigned an active JupyterLab server on hosted on the cloud. Unless otherwise announced, the link to your server is 
+
+```
+https://statgenetics.github.io/statgen-courses/<firstname_lastname>
+```
+
+where you replace `<firstname_lastname>` with your name used in your course registration form, in lower case. For example, for someone named Amanda Liu, the link will be `https://statgenetics.github.io/statgen-courses/amanda_liu`. Please adjust this URL and enter it to your web browser. 
+
+We have already pre-configured all the software and data needed to run the tutorials. The tutorial commands are available in their respective folders, in either of two formats: Jupyter Notebooks or text files. Detailed explanations for each format will be provided in the following sections.
 
 This will be the JupyterLab interface once you open the URL,
 
 <img width="1510" alt="image" src="https://github.com/statgenetics/statgen-courses/assets/51805224/2e1cb821-f8cd-4e58-8094-644c1b56d6cd">
 
-The left panel of the JupyterLab displays all files available. Currently, you are seeing a list of folders for the exercises that we support for the course. Exercises in the `archive` folder were used in courses from previous years and are no longer being tested.
+The left panel of the JupyterLab displays all files available. Currently, you are seeing a list of folders for the exercises that we support for the course. Exercises in the `archive` folder were used in courses from previous years and are no longer being actively maintained.
 
 On the right panel, you can see a launcher window where you can choose to launch a `Notebook` or a `Console` of different kernels, or a command `Terminal`.
 
@@ -78,9 +87,9 @@ This may happen when you run code chunks containing `sos run pipeline/regenie.ip
 
 # Running on local computer
 
-We use [`docker`](https://docker.com/) to configure the tutorial software environment, and a script called [`statgen-setup`](https://raw.githubusercontent.com/statgenetics/statgen-courses/master/src/statgen-setup), written in [`SoS` language](https://vatlab.github.io/sos-docs/) to initialize the docker containers for running the tutorials. If you use your own computer, e.g. a Mac or Linux laptop, you need to install `docker` and `SoS`, as well as the `statgen-setup` script. 
+We use a script called [`statgen-setup`](https://raw.githubusercontent.com/statgenetics/statgen-courses/master/src/statgen-setup), written in [`SoS` language](https://vatlab.github.io/sos-docs/) to initialize the docker containers for running the tutorials. If you use your own computer, e.g. a Mac or Linux laptop, you need to install `docker` and `SoS`, as well as the `statgen-setup` script.
 
-**Instructions below are tested on Mac and Linux computers. Currently we do not offer support to running under Windows, although it will still work for a Windows running the [Windows Subsystem for Linux (WSL)](https://docs.microsoft.com/en-us/windows/wsl/install). Windows users can follow the WSL installation instructions to configure their Windows system, before returning to the installation instructions below.**
+**Instructions below are tested on Mac and Linux computers. Currently we do not offer support to running directly under Windows, although it will still work for a Windows running the [Windows Subsystem for Linux (WSL)](https://docs.microsoft.com/en-us/windows/wsl/install). Windows users can follow the WSL installation instructions to configure their Windows system, before returning to the installation instructions below.**
 
 To open up JupyterLab server on Windows, it is recommended that a modern web browser be used, eg Edge instead of Internet Explorer.
 
@@ -96,42 +105,9 @@ A few notes for Mac users:
 
 ## Install SoS
 
-SoS requires Python 3. You may skip the next section on `micromamba` if:
+SoS is distributed on both [`pypi`](https://pypi.org/project/sos/) and [`conda-forge`](https://anaconda.org/conda-forge/sos). If you are familiar with `pypi` or `conda` please install SoS the same way as a conventional Python package distributed through these repositories. 
 
-1. your computer already has Python 3 and has the `pip` module installed with Python 3; or
-2. you already have a `conda` package manager installed with Python 3, (eg, `micromamba`, `anaconda`, `miniconda`), have worked with `conda` in the past and knows how to install software from `conda-forge`.
-
-To install SoS, please open a command terminal on your computer. For Mac users please type "terminal" in your Application home page and click on the app that shows up. 
-
-### Install Python 3 environment via `micromamba`
-
-For those who needs to install Python 3 from scratch, we suggest installing Python 3 and SoS through [`micromamba`](https://mamba.readthedocs.io/en/latest/user_guide/micromamba.html). To do so, copy and paste this line to your terminal:
-
-```
-"${SHELL}" <(curl -L micro.mamba.pm/install.sh)
-```
-
-Follow the prompts to install. After installation is complete, you need to open up a new terminal window for the installation to take effect. You can type in the command terminal `micromamba -h` to verify the installation. You should see some output which indicates that installation is successful.
-
-Next you can type:
-
-```
-micromamba activate
-```
-
-to activate the `base` environment, and use
-
-```
-micromamba install pip
-```
-
-to install `pip`.
-
-**Notice: every time you open a new terminal you need to first type `micromamba activate` to load this base Python 3 environment installed by `micromamba`, which will allow you to install and run commands necessary to launch the course material, as you will find in the rest of the document.**
-
-### Install SoS via `pip`
-
-If you have the `pip` module for Python 3 you can install SoS using should be available if you have installed `micromamba` or other equivalent software environment. To install SoS, please type in command terminal `pip install sos` to download the latest software and install it. To verify the installation please type `sos -h` you should see valid output showing the command interface of the `sos` program.
+If you have never worked with any Python package management tools or never used `conda` (none of `miniconda`, `micromamba`, `mamba`, `pixi`) and would like to start from scratch, [this document](https://wanggroup.org/orientation/jupyter-setup) provides a quick way to setup a production `conda` environment using `pixi` and `micromamba`, with SoS installed along with other tools such as R, Python 3, and Jupyter Lab. The document is written with setting up the software environment on a high performance computing cluster (HPC) although the exact same setup should also apply to your MacOS, Linux PC and Windows PC with WSL installed. **Caution that this will make changes to your local computing environment, including adding extra lines of shell environment configuration such as `export PATH` commands, to your shell configuration file.** Usually for novices with a computer not configured with these tools, it is not harmful to use our setup. However for savvy developers it is strongly suggested that you complete SoS installation within your existing software environment.
 
 ## Install `statgen-setup` script
 
@@ -145,18 +121,19 @@ to make this script executable. You should now be able to run this script in the
 
 You can also move this script to specific folders in your system (`bash` PATH) such that you will be able to run it simply as `statgen-setup` without having to type in the path e.g. `./`. One possibility is to install it to where `sos` program is installed. To do so, first type `which sos` to see the path where `sos` is installed to. Then you can move `statgen-setup` script to that same path (either via `mv` command on the terminal, or cut and paste it through the file manager in your operating system).
 
+## Launching tutorials
 
-## Launching a JupyterLab
-
-To launch JupyterLab, please run from the command terminal:
+To launch the environment to run the tutorials, please run from the command terminal:
 ```
 ./statgen-setup serve
 ```
-You will see in the terminal that the script is dowloading files
+**Caution that the first time you run this command, it will pull the docker image containing all software packages used for the course which is about 5GB and may take a while to download.**
+
+You will see in the terminal that the script is downloading the latest tutorial files
 
 <img width="579" alt="image" src="https://github.com/statgenetics/statgen-courses/assets/51805224/06455996-1906-4fa2-9275-bd838ede6153">
 
-When it's done, you should see a line printed on the screen that contains a URL:
+When it completes, you should see a line printed on the screen that contains a URL:
 
 <img width="1143" alt="image" src="https://github.com/statgenetics/statgen-courses/assets/51805224/2f7f9dcc-899a-4702-b000-ed67d6d0cb0c">
 
@@ -164,22 +141,29 @@ Please copy that URL to your web browser. Your JupyterLab server should start li
 
 <img width="1512" alt="image" src="https://github.com/statgenetics/statgen-courses/assets/51805224/aabdb8ee-ca8a-4aed-9574-3ae35709da9b">
 
+At this point, please open a `Terminal` under `Other` in the launcher window, and run
 
-Please open a `Terminal` under `Other` in the launcher window, and run
 ```
 get-data
 ``` 
-This is to download all the data required to run the tutorials. It may take a while for `get-data` command to load the data. Please wait to start the tutorials until after the command is complete.
 
-The tutorials are in the same structure as described in section **Running on a pre-configured cloud server**. Please follow the same instructions described before to launch the exercises.
+This is to download all the data required to run the tutorials. It may take a while for `get-data` command to load the data. Please wait to using the tutorials until after this command is completed.
 
-### A note on `Annovar`
+**All data and tutorials will be downloaded to this folder on your computer, `~/statgen_course_$USER` where `$USER` is your username on the system.**
 
-We cannot install ANNOVAR program due to license restriction. Exercise involving ANNOVAR annotations will not work unless you manually install ANNOVAR to the /home/jovyan/.pixi/bin folder of the tutorials. Please find relavent information [here](https://annovar.openbioinformatics.org/en/latest/user-guide/download/).
+The tutorials are in the same structure as described in section **Running on a pre-configured cloud server**. Please follow the same instructions described in that section to run the tutorials.
+
+### A note on `ANNOVAR`
+
+We can neither pre-install ANNOVAR program to our container, nor redistribute it, due to license restriction. Exercise involving ANNOVAR annotations will not work unless you manually install ANNOVAR to the `/home/jovyan/.pixi/bin` folder inside of this server. Please find [ANNOVAR software here](https://annovar.openbioinformatics.org/en/latest/user-guide/download/) and try to install it.
+
+Alternatively you can download and decompress ANNOVAR to `~/statgen_course_$USER`, which you should be able to access within the Juypter Lab server you launched for the tutorials. You can then follow the ANNOVAR user guide to install it yourself.
 
 # Video illustrations
 
 To facilitate users setting up their computer for the course exercises, we have prepared video instructions available on YouTube. 
+
+**Please skip the part for conda and SoS installation as it is obsolete. Only use this videos for instruction on WSL2 and Docker installations**
 
 ## Install WSL2, Docker, Conda and SoS on Windows
 
@@ -192,10 +176,6 @@ To facilitate users setting up their computer for the course exercises, we have 
 ## Install Docker, Conda and SoS on Ubuntu Linux
 
 [![installation Ubuntu Linux](https://img.youtube.com/vi/3K-sGzxsyK0/0.jpg)](https://www.youtube.com/watch?v=3K-sGzxsyK0)
-
-## Launch tutorials
-
-[![launch](https://img.youtube.com/vi/OgHvRVtIIog/0.jpg)](https://www.youtube.com/watch?v=OgHvRVtIIog)
 
 # Get help
 
