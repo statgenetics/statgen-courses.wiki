@@ -89,7 +89,10 @@ This may happen when you run code chunks containing `sos run pipeline/regenie.ip
 
 We use a script called [`statgen-setup`](https://raw.githubusercontent.com/statgenetics/statgen-courses/master/src/statgen-setup), written in [`SoS` language](https://vatlab.github.io/sos-docs/) to initialize the docker containers for running the tutorials. If you use your own computer, e.g. a Mac or Linux laptop, you need to install `docker` and `SoS`, as well as the `statgen-setup` script.
 
-**Instructions below are tested on Mac and Linux computers. Currently we do not offer support to running directly under Windows, although it will still work for a Windows running the [Windows Subsystem for Linux (WSL)](https://docs.microsoft.com/en-us/windows/wsl/install). Windows users can follow the WSL installation instructions to configure their Windows system, before returning to the installation instructions below.**
+Caution that:
+
+1. Instructions below are tested on Mac and Linux computers. Currently we do not offer support to running directly under Windows, although it will still work for a Windows running the [Windows Subsystem for Linux (WSL)](https://docs.microsoft.com/en-us/windows/wsl/install). Windows users can follow the WSL installation instructions to configure their Windows system, before returning to the installation instructions below.
+2. For savvy users who wish to setup the computing environment without using Docker, we have [this internal document](https://wanggroup.org/compbio_tutorial/course_setup) to show how it works. Interested users are on their own to explore this option, and although it is still possible to [post potential issues on GitHub to discuss with us](https://github.com/statgenetics/statgen-courses/issues), this approach is not officially supported by our course instructor team and therefore relevant requests may be responded at a lower priority.
 
 To open up JupyterLab server on Windows, it is recommended that a modern web browser be used, eg Edge instead of Internet Explorer.
 
