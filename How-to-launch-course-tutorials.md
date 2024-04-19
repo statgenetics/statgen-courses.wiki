@@ -155,9 +155,7 @@ The tutorials are in the same structure as described in section **Running on a p
 
 ### A note on `ANNOVAR`
 
-We can neither pre-install ANNOVAR program to our container, nor redistribute it, due to license restriction. Exercise involving ANNOVAR annotations will not work unless you manually install ANNOVAR to the `/home/jovyan/.pixi/bin` folder inside of this server. Please find [ANNOVAR software here](https://annovar.openbioinformatics.org/en/latest/user-guide/download/) and try to install it.
-
-Alternatively you can download and decompress ANNOVAR to `~/statgen_course_$USER`, which you should be able to access within the Juypter Lab server you launched for the tutorials. You can then follow the ANNOVAR user guide to install it yourself.
+We can neither pre-install ANNOVAR program to our container, nor redistribute it, due to license restriction. Exercise involving ANNOVAR annotations will not work unless you manually install ANNOVAR to the `/home/jovyan/.pixi/bin` folder inside of this server. Please find [ANNOVAR software here](https://annovar.openbioinformatics.org/en/latest/user-guide/download/). You can download and decompress ANNOVAR to `~/statgen_course_$USER`, which you should be able to access within the Juypter Lab server you launched for the tutorials. You can then follow the ANNOVAR user guide to install it yourself.
 
 # Video illustrations
 
