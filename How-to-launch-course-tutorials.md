@@ -40,7 +40,7 @@ Currently available tutorial with commands provided in text files:
 
 | Exercise / folder name | Text file name| 
 |        :---:           |        :---:         |
-| basic_plink_r_nothnagel | plink_r_commands.txt |
+| plink_r_nothnagel | plink_r_commands.txt |
 | epistasis | epistasis_commands.txt |
 | fastlmm_gcta | FASTLMM_GCTA_commands.txt |
 | mendelian_randomization | MR_exercise_TwoSampleMR.R |
