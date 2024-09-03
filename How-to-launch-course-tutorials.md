@@ -99,6 +99,9 @@ We provide [a docker image]() containing the resources necessary for running the
 FIXME
 ```
 
+Note that even with a docker image, `regenie` exercise still will not work on MacOS with Apple Silicon chips.
+
+
 # Get help
 
 Please open a ticket in our issue tracker if you have any difficulty setting up your system: https://github.com/statgenetics/statgen-courses/issues We will help you trouble-shoot. 
