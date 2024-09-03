@@ -99,7 +99,7 @@ We provide [a docker image](https://hub.docker.com/r/yiweizh/rockefeller-jupyter
 FIXME
 ```
 
-Note that even with a docker image, `regenie` exercise still will not work on MacOS with Apple Silicon chips.
+Note that even using a docker image, `regenie` exercise still will not work properly on MacOS with Apple Silicon chips.
 
 
 # Get help
