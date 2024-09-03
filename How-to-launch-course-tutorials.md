@@ -85,8 +85,19 @@ ERROR: [regenie_qc (regenie_qc)]: [0]: Failed to obtain lock /tmp/jovyan/.sos/ae
 
 This may happen when you run code chunks containing `sos run pipeline/regenie.ipynb`. It happens sometimes because of disk latency on the cloud server that created unnecessary file locks. Simply re-run the chunk where you receive this error; or, run in your command line terminal `rm -rf /tmp/jovyan/.sos/*` to remove all lock files. 
 
-# Running on local computer
-Please follow the setup here: https://wanggroup.org/compbio_tutorial/course_setup.html
+# Running on local computer with software installed
+
+Please follow the setup here to install all the software needed and launch the exercises --- for Linux, MacOS and Windows with [WSL system](https://learn.microsoft.com/en-us/windows/wsl/install) configured: https://wanggroup.org/compbio_tutorial/course_setup.html
+
+Note that some software packages used in the exercises do not support MacOS. This include `plink.multivariate` and `fastlmm`. Also, `regenie` does not support MacOS with Apple Silicon chips.
+
+# Running on local computer with docker image
+
+We have built a docker image for the course, available from .... You can [install docker](https://github.com/statgenetics/statgen-courses/wiki/%5BBefore-2024%5D-How-to-launch-course-tutorials#install-docker) (and [video](https://github.com/statgenetics/statgen-courses/wiki/%5BBefore-2024%5D-How-to-launch-course-tutorials#video-illustrations) which you should only focus on the docker installation but skip conda and SoS!) on your computer, then launch the exercises locally. The command to use for starting the exercises from docker image is:
+
+```
+FIXME
+```
 
 # Get help
 
