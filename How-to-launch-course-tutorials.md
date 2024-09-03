@@ -93,7 +93,7 @@ Note that some software packages used in the exercises do not support MacOS. Thi
 
 # Running on local computer with docker image
 
-We provide [a docker image](http://docker.io/yiweizh/rockefeller-jupyter:latest) containing the resources necessary for running the exercises on your own computer. You can [install docker](https://github.com/statgenetics/statgen-courses/wiki/%5BBefore-2024%5D-How-to-launch-course-tutorials#install-docker) (and [video](https://github.com/statgenetics/statgen-courses/wiki/%5BBefore-2024%5D-How-to-launch-course-tutorials#video-illustrations) which you should only focus on the docker installation but skip conda and SoS!) on your computer, then launch the exercises locally. The command to use for starting the exercises from docker image is:
+We provide [a docker image](https://hub.docker.com/r/yiweizh/rockefeller-jupyter) containing the resources necessary for running the exercises on your own computer. You can [install docker](https://github.com/statgenetics/statgen-courses/wiki/%5BBefore-2024%5D-How-to-launch-course-tutorials#install-docker) (and [video](https://github.com/statgenetics/statgen-courses/wiki/%5BBefore-2024%5D-How-to-launch-course-tutorials#video-illustrations) which you should only focus on the docker installation but skip conda and SoS!) on your computer, then launch the exercises locally. The command to use for starting the exercises from docker image is:
 
 ```
 FIXME
