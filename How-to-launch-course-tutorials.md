@@ -96,8 +96,10 @@ Note that some software packages used in the exercises do not support MacOS. Thi
 We provide [a docker image](https://hub.docker.com/r/yiweizh/rockefeller-jupyter) containing the resources necessary for running the exercises on your own computer. You can [install docker](https://github.com/statgenetics/statgen-courses/wiki/%5BBefore-2024%5D-How-to-launch-course-tutorials#install-docker) (and [video](https://github.com/statgenetics/statgen-courses/wiki/%5BBefore-2024%5D-How-to-launch-course-tutorials#video-illustrations) which you should only focus on the docker installation but skip conda and SoS!) on your computer, then launch the exercises locally. The command to use for starting the exercises from docker image is:
 
 ```
-FIXME
+docker run --platform linux/amd64 -p 8888:8888 yiweizh/rockefeller-jupyter:latest
 ```
+
+and follow the prompt to copy-paste the URL generated to the browser. Then you should start a terminal interface in Jupyter Lab and type `get-data` to download data to the VM. 
 
 Note that even using a docker image, `regenie` exercise still will not work properly on MacOS with Apple Silicon chips.
 
