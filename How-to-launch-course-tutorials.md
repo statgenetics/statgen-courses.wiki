@@ -89,21 +89,10 @@ This may happen when you run code chunks containing `sos run pipeline/regenie.ip
 
 Please follow [the setup here](https://wanggroup.org/compbio_tutorial/course_setup.html) to install all the software needed and launch the exercises. The instruction works for Linux, MacOS and Windows with [WSL system](https://learn.microsoft.com/en-us/windows/wsl/install) configured.
 
-Note that some software packages used in the exercises do not support MacOS. This include `plink.multivariate` and `fastlmm`. Also, `regenie` does not support MacOS with Apple Silicon chips.
-
-# Running on local computer with docker image
-
-We provide [a docker image](https://hub.docker.com/r/yiweizh/rockefeller-jupyter) containing the resources necessary for running the exercises on your own computer. You can [install docker](https://github.com/statgenetics/statgen-courses/wiki/%5BBefore-2024%5D-How-to-launch-course-tutorials#install-docker) (and [video](https://github.com/statgenetics/statgen-courses/wiki/%5BBefore-2024%5D-How-to-launch-course-tutorials#video-illustrations) which you should only focus on the docker installation but skip conda and SoS!) on your computer, then launch the exercises locally. The command to use for starting the exercises from docker image is:
-
-```
-docker run --platform linux/amd64 -p 8888:8888 yiweizh/rockefeller-jupyter:latest
-```
-
-and follow the prompt to copy-paste the URL generated to the browser. Then you should start a terminal interface in Jupyter Lab and type `get-data` to download data to the VM. 
-
-Note that even using a docker image, `regenie` exercise still will not work properly on MacOS with Apple Silicon chips.
-
+Note that some software packages used in the exercises do not support MacOS. This include `plink.multivariate` and `fastlmm`. Also, `regenie` does not support MacOS with Apple Silicon chips. We therefore recommend using your institutes HPC Linux system to configure these local environments.
 
 # Get help
 
-Please open a ticket in our issue tracker if you have any difficulty setting up your system: https://github.com/statgenetics/statgen-courses/issues We will help you trouble-shoot. 
+Currently the IT support of the course, provided by [MemVerge Inc](https://memverge.com/), includes assistance with setting up the cloud computing environment for participants to launch the exercises directly, as well as support for those who wish to install the course material on their own computers. Support for individual participants will be provided via Slack, which you will be invited to join prior to the course. You will have one week before the course to set up your computing environment if desired. This step is optional, as you can always use the cloud computing environment provided by the course.
+
+For those who have not participated in the course but still interested in setting it up for self-education, please open a ticket in our issue tracker if you have any difficulty setting up your system: https://github.com/statgenetics/statgen-courses/issues We will help you trouble-shoot. 
