@@ -91,6 +91,8 @@ Please follow [the setup here](https://wanggroup.org/compbio_tutorial/course_set
 
 Note that some software packages used in the exercises do not support MacOS. This include `plink.multivariate` and `fastlmm`. Also, `regenie` does not support MacOS with Apple Silicon chips. We therefore recommend using your institutes HPC Linux system to configure these local environments.
 
+**Data download:** all data used for the exercise are available on synapse.org, with synapse ID `syn18700992`. You can either download the entire data-set to your computer, or, depending on which exercise you run, only download that sub-folder. Please follow [these instructions](https://help.synapse.org/docs/Finding-and-Downloading-Data.2003796231.html) for download from synapse.org.
+
 # Get help
 
 Currently the IT support of the course, provided by [MemVerge Inc](https://memverge.com/), includes assistance with setting up the cloud computing environment for participants to launch the exercises directly, as well as support for those who wish to install the course material on their own computers. Support for individual participants will be provided via Slack, which you will be invited to join prior to the course. You will have one week before the course to set up your computing environment if desired. This step is optional, as you can always use the cloud computing environment provided by the course.
