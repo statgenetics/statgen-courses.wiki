@@ -32,7 +32,7 @@ Currently available tutorials based on IPython Notebooks:
 |plink | plink_Data_QC.ipynb plink_Substurcture.ipynb|
 |regenie | regenie_example.ipynb|
 |statgen_basic | statgen_equations.ipynb |
-|twas | multivariate_prediction.ipynb |
+|twas | mr_mash.ipynb, twas_test.ipynb |
 
 ## Tutorial commands available in text files
 
