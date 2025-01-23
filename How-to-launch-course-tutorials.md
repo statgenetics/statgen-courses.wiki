@@ -8,7 +8,7 @@ At the beginning of the course, you will be assigned an active JupyterLab server
 https://statgenetics.github.io/statgen-courses/<your_name>
 ```
 
-where you replace `<your_name>` with what the course organizers provide you based on the name used in your course registration form in lower case. For example, for someone named Amanda Liu, you may receive a link like `https://statgenetics.github.io/statgen-courses/amanda_liu`. Please adjust this URL and enter it to your web browser. 
+where you replace `<your_name>` with what the course organizers provide you based on the name used in your course registration form in lower case. Please adjust this URL and enter it to your web browser. 
 
 We have already pre-configured all the software and data needed to run the tutorials. The tutorial commands are available in their respective folders, in either of two formats: Jupyter Notebooks or text files. Detailed explanations for each format will be provided in the following sections.
 
