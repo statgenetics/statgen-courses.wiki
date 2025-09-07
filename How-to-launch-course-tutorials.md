@@ -1,4 +1,4 @@
-Our course tutorials are available via two options: a pre-configured cloud server or docker images with pre-installed software and utility to download data. In both cases, you will be able to launch and work with all exercises using JupyterLab.
+Our course tutorials are available via two options: a pre-configured cloud server you can assess directly, or on your own Linux computing environment after following our software setup instruction to configure. In both cases, you will be able to launch and work with all exercises using JupyterLab.
 
 # Running on a pre-configured cloud server
 
@@ -8,17 +8,15 @@ At the beginning of the course, you will be assigned an active JupyterLab server
 https://statgenetics.github.io/statgen-courses/<your_name>
 ```
 
-where you replace `<your_name>` with what the course organizers provide you based on the name used in your course registration form in lower case. Please adjust this URL and enter it to your web browser. 
-
-We have already pre-configured all the software and data needed to run the tutorials. The tutorial commands are available in their respective folders, in either of two formats: Jupyter Notebooks or text files. Detailed explanations for each format will be provided in the following sections.
+where you replace `<your_name>` with what the course organizers provide you based on the name used in your course registration form in lower case, most likely your `firstname_lastname`. Please adjust this URL and enter it to your web browser. You should find the codes and data needed to run the tutorials in the left sidebar of the JupterLab GUI. The tutorial commands are available in their respective folders, in either of two formats: Jupyter Notebooks or text files. Detailed explanations for each format will be provided in the following sections.
 
 This will be the JupyterLab interface once you open the URL,
 
 <img width="1510" alt="image" src="https://github.com/statgenetics/statgen-courses/assets/51805224/2e1cb821-f8cd-4e58-8094-644c1b56d6cd">
 
-The left panel of the JupyterLab displays all files available. Currently, you are seeing a list of folders for the exercises that we support for the course. Exercises in the `archive` folder were used in courses from previous years and are no longer being actively maintained.
+On the left you see a list of folders for the exercises that we support for the course. Exercises in the `archive` folder were used in courses from previous years and are no longer being actively maintained.
 
-On the right panel, you can see a launcher window where you can choose to launch a `Notebook` or a `Console` of different kernels, or a command `Terminal`.
+On the right you may find a launcher window where you can choose to launch a `Notebook` or a `Console` of different kernels, or a command `Terminal`.
 
 ## Tutorial commands available in IPython notebook 
 
@@ -48,7 +46,7 @@ Currently available tutorial with commands provided in text files:
 | popgen_nothnagel | popgen_drift.R, popgen_selection.R, genepi_popgen.q |
 | regression_nothnagel | regression.R, multifactorial_script.txt |
 
-Since commands for most of the exercises are written in a mix of bash and R, we recommended launching a `SoS Notebook`. This is because `SoS Notebook` allows you to change kernels for each code chunk, which prevents the confusion of opening multiple notebooks or consoles.
+Since commands for most of the exercises are written in a mix of bash and R, we recommended running with a `SoS Notebook`. This is because `SoS Notebook` allows you to change kernels for each code chunk, which prevents the confusion of opening multiple notebooks or consoles.
 
 To launch a new `SoS Notebook`, simply select `SoS` under the `Notebook` section in the launcher window, and you will be able to select kernels for each code chunk on the top right corner,
 
@@ -73,7 +71,6 @@ head plink.assoc
 to read the beginning of the file.
 
 
-
 ### Regenie
 
 When running the exercise, you may receive the following error:
@@ -83,13 +80,13 @@ ERROR: regenie_qc (id=387a6c10b5d599d9) returns an error.
 ERROR: [regenie_qc (regenie_qc)]: [0]: Failed to obtain lock /tmp/jovyan/.sos/ae7fddb7f73ac3ee.lock for input regenie_statgen_mwe/1000G.EUR.mwe.pruned.bed and output /home/jovyan/handson-tutorials/contents/regenie/output_vc/cache/1000G.EUR.mwe.pruned.qc_pass.id /home/jovyan/handson-tutorials/contents/regenie/output_vc/cache/1000G.EUR.mwe.pruned.qc_pass.snplist. It is likely that these files are protected by another SoS process or concurrant task that is generating the same set of files. Please manually remove the lockfile if you are certain that no other process is using the lock.
 ```
 
-This may happen when you run code chunks containing `sos run pipeline/regenie.ipynb`. It happens sometimes because of disk latency on the cloud server that created unnecessary file locks. Simply re-run the chunk where you receive this error; or, run in your command line terminal `rm -rf /tmp/jovyan/.sos/*` to remove all lock files. 
+This may happen when you run code chunks containing `sos run pipeline/regenie.ipynb`. It happens sometimes because of disk latency on the cloud server that created unnecessary file locks. Simply re-run the chunk where you receive this error; or, run in your command line terminal `rm -rf /tmp/ubuntu/.sos/*` to remove all lock files. 
 
 # Running on local computer with software installed
 
 Please follow [the setup here](https://wanggroup.org/compbio_tutorial/course_setup.html) to install all the software needed and launch the exercises. The instruction works for Linux, MacOS and Windows with [WSL system](https://learn.microsoft.com/en-us/windows/wsl/install) configured.
 
-Note that some software packages used in the exercises do not support MacOS. This include `plink.multivariate` and `fastlmm`. Also, `regenie` does not support MacOS with Apple Silicon chips. We therefore recommend using your institutes HPC Linux system to configure these local environments.
+Note that even though the same instruction works on MacOS, some software packages used in the exercises do not support MacOS. This include `plink.multivariate` and `fastlmm`. Also, `regenie` does not support MacOS with Apple Silicon chips. We therefore recommend using your institutes HPC Linux system to configure these local environments.
 
 ## Data download
 
@@ -97,6 +94,4 @@ Note that some software packages used in the exercises do not support MacOS. Thi
 
 # Get help
 
-Currently the IT support of the course, provided by [MemVerge Inc](https://memverge.com/), includes assistance with setting up the cloud computing environment for participants to launch the exercises directly, as well as support for those who wish to install the course material on their own computers. Support for individual participants will be provided via Slack, which you will be invited to join prior to the course. You will have one week before the course to set up your computing environment if desired. This step is optional, as you can always use the cloud computing environment provided by the course.
-
-For those who have not participated in the course but still interested in setting it up for self-education, please open a ticket in our issue tracker if you have any difficulty setting up your system: https://github.com/statgenetics/statgen-courses/issues We will help you trouble-shoot. 
+For those who participate the course please reach out to the instructors on site and/or remote teaching assistants for help via slack. For those who have not participated in the course but still interested in setting it up for self-education, please open a ticket in our issue tracker if you have any difficulty setting up your system: https://github.com/statgenetics/statgen-courses/issues We will help you trouble-shoot. 
