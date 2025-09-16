@@ -88,7 +88,7 @@ Please follow [the setup here](https://wanggroup.org/compbio_tutorial/course_set
 
 Note that even though the same instruction works on MacOS, some software packages used in the exercises do not support MacOS. This include `plink.multivariate` and `fastlmm`. Also, `regenie` does not support MacOS with Apple Silicon chips. We therefore recommend using your institutes HPC Linux system to configure these local environments.
 
-## Data download
+# Data download
 
 **Data download:** all data used for the exercise are available on synapse.org, with synapse ID `syn18700992`. You can either download the entire data-set to your computer, or, depending on which exercise you run, only download that sub-folder. Please follow [these instructions](https://help.synapse.org/docs/Finding-and-Downloading-Data.2003796231.html) for download from synapse.org.
 
